@@ -1,0 +1,1597 @@
+StudentID,Name,Gender,StudyGroup,Subject,StudyHoursPerWeek,AttendancePct,Score
+STU1077,Megan Young,Male,A,History,12.4,95.4,58.1
+STU1077,Megan Young,Male,A,Science,12.4,95.4,73.5
+STU1123,Michelle Harmon,Male,A,English,13.0,78.0,70.4
+STU1300,Tanner Mitchell DDS,Male,B,Computer Science,5.8,73.7,55.7
+STU1093,Christina Walters,Female,A,History,12.0,92.9,67.2
+STU1104,Richard Henson,Female,B,Science,12.1,100.0,71.7
+STU1270,Jasmin Alvarado,Female,A,Science,13.4,87.0,81.0
+STU1115,Diana May,Female,C,Science,15.4,83.3,74.8
+STU1171,Darlene Miller,Male,A,English,7.8,70.1,50.9
+STU1238,Sara Johnston,Female,B,Science,18.4,71.4,100.0
+STU1113,Crystal Johnson,Female,C,English,9.3,78.8,74.9
+STU1286,Joseph Knight,Male,A,Computer Science,14.5,83.0,53.1
+STU1109,Sharon Cochran,Male,A,Science,8.9,85.7,77.3
+STU1108,Evelyn Galvan,Male,B,Computer Science,9.7,69.3,69.0
+STU1286,Joseph Knight,Male,A,English,14.5,83.0,66.1
+STU1202,Elizabeth Perkins,Male,B,History,18.9,72.7,55.8
+STU1161,Jennifer Adkins,Female,B,English,17.2,89.8,89.2
+STU1182,Angela Vaughn,Female,C,English,7.6,97.1,84.0
+STU1174,Nicole Herring,Female,B,English,10.8,92.5,82.8
+STU1266,Kimberly Gibson,Female,A,Computer Science,1.6,82.3,41.5
+STU1089,Aimee Montoya,Male,A,Science,16.6,88.1,87.4
+STU1160,Paul Castaneda,Male,C,English,14.7,78.5,98.8
+STU1232,Christopher Parker,Female,A,English,17.4,97.5,76.8
+STU1306,Edward Burgess,Female,B,History,18.2,94.3,90.2
+STU1237,David Davis,Male,A,Science,15.1,77.4,71.8
+STU1290,David Smith,Male,B,Science,16.1,81.3,71.3
+STU1225,Benjamin Smith,Male,B,History,12.5,82.7,67.5
+STU1318,Stephen Hoffman,Male,B,History,5.6,90.3,61.4
+STU1240,Andrew Avila,Female,A,Science,4.5,77.6,42.7
+STU1051,Danny Morgan,Female,B,History,9.6,86.2,69.7
+STU1167,Alyssa Day,Male,A,Science,18.5,89.0,88.8
+STU1166,Alyssa Long,Male,A,English,10.7,89.2,58.1
+STU1105,Marc Moore,Male,A,English,12.6,78.4,71.6
+STU1258,Denise Davenport,Female,B,Computer Science,8.1,82.4,51.3
+STU1253,Barbara Dudley,Male,B,Science,11.2,74.1,77.2
+STU1033,Nathan Maldonado,Female,B,Science,13.7,94.9,75.0
+STU1047,Shane Henderson,Female,A,Mathematics,10.5,96.4,59.6
+STU1317,Ashley Hall,Male,A,Science,9.9,86.8,77.5
+STU1303,Sara Fuller,Female,A,Computer Science,3.2,87.1,68.64270833333333
+STU1134,Rebecca Jackson,Female,C,English,4.4,67.5,65.8
+STU1294,Ryan Gonzalez,Male,A,Science,20.2,91.2,59.4
+STU1079,Lisa Barnes,Male,A,Computer Science,0.0,87.8,61.0
+STU1151,Pamela Boyd,Male,C,English,12.4,88.1,100.0
+STU1212,Melissa Martinez,Female,C,Science,12.9,72.7,36.9
+STU1307,Carlos Ryan,Male,A,English,1.2,93.7,53.0
+STU1150,David Wright,Female,B,History,12.8,87.4,71.1
+STU1076,Angela Lopez,Female,C,History,7.1,78.5,67.5
+STU1131,Dustin Jordan,Male,C,Science,0.0,95.8,73.0
+STU1058,Brent Jordan,Male,A,History,11.5,69.7,76.0
+STU1204,Erin Warner,Female,A,Computer Science,3.8,91.5,64.7
+STU1169,Daniel Murphy,Female,C,History,0.8,85.0,52.3
+STU1238,Sara Johnston,Female,B,Computer Science,18.4,71.4,81.3
+STU1173,Matthew Harrington,Male,A,Science,12.1,85.9,55.6
+STU1130,Elizabeth Kelley,Male,A,English,13.4,90.4,74.6
+STU1253,Barbara Dudley,Male,B,History,11.2,74.1,73.8
+STU1166,Alyssa Long,Male,A,Computer Science,10.7,89.2,63.4
+STU1205,David Martinez,Male,A,History,13.4,94.9,57.3
+STU1087,Christopher Bass,Female,C,Science,10.2,60.2,54.5
+STU1192,Debra Christian,Female,C,English,19.5,80.2,73.8
+STU1040,Paula Moreno,Male,A,English,17.6,69.4,76.1
+STU1021,Patty Perez,Male,A,History,16.4,76.2,68.64270833333333
+STU1002,Angie Henderson,Female,A,English,10.4,100.0,63.2
+STU1287,Carolyn Miller,Female,A,Computer Science,6.7,98.2,68.64270833333333
+STU1009,Ryan Munoz,Female,A,English,10.5,90.1,72.5
+STU1189,Jessica Gross,Male,A,English,14.0,86.7,72.3
+STU1031,James Ferrell,Male,C,Science,18.7,78.4,86.8
+STU1163,Jeffrey Johnson,Female,A,Science,13.8,76.7,74.1
+STU1043,Anthony Humphrey,Female,B,English,11.6,90.3,70.0
+STU1213,Katherine Salas,Male,A,Computer Science,25.2,100.0,73.4
+STU1267,Colin Terry,Female,A,History,5.8,84.1,77.1
+STU1133,Daniel Kennedy,Male,C,History,10.5,86.0,77.5
+STU1123,Michelle Harmon,Male,A,Computer Science,13.0,78.0,86.8
+STU1085,Daniel Baker,Male,C,Mathematics,8.7,78.2,50.1
+STU1200,Melissa Brewer,Female,C,Science,16.8,68.0,59.2
+STU1010,Monica Herrera,Male,B,Science,13.2,83.4,81.8
+STU1165,John Anderson,Female,B,Mathematics,16.7,89.9,90.1
+STU1110,Richard Rodriguez,Male,A,English,10.1,79.8,68.7
+STU1224,Matthew Moore,Male,B,History,12.9,87.7,64.3
+STU1213,Katherine Salas,Male,A,Science,25.2,100.0,100.0
+STU1226,Kirk Carter,Female,A,English,11.5,92.1,74.0
+STU1276,Wayne Morgan,Female,B,English,10.2,87.8,75.2
+STU1305,Kevin Oconnor,Female,A,History,4.9,84.82219387755103,68.3
+STU1080,Kelly Donovan,Female,B,History,7.9,84.82219387755103,63.6
+STU1042,Sherry Decker,Male,C,English,11.4,90.0,63.0
+STU1069,William Baker,Female,C,History,10.4,90.0,61.6
+STU1092,Denise Jacobs,Female,C,Computer Science,7.6,76.3,73.2
+STU1035,Jeffrey Chavez,Female,A,Science,16.0,87.4,54.2
+STU1014,Dylan Miller,Male,B,Mathematics,12.8,81.5,64.9
+STU1119,Jeffrey Chandler,Female,A,Computer Science,13.4,95.5,80.0
+STU1230,Jessica Stephens,Female,A,History,9.1,75.6,83.4
+STU1311,Victor Taylor,Male,A,Science,11.8,100.0,62.9
+STU1218,Justin Torres,Female,C,Mathematics,13.1,85.7,53.9
+STU1153,Devon Flores,Male,C,English,19.9,89.2,88.6
+STU1256,Susan Murray MD,Female,B,English,8.6,84.8,68.64270833333333
+STU1254,Cynthia Moore,Male,B,History,12.0,88.7,65.0
+STU1235,Kathryn Snyder,Female,C,Science,0.4,84.5,70.6
+STU1312,Shannon Ramsey,Male,C,Computer Science,10.3,84.82219387755103,75.6
+STU1093,Christina Walters,Female,A,Science,12.0,92.9,36.7
+STU1285,Elaine Brooks,Male,C,Mathematics,11.3,94.5,49.2
+STU1106,Sharon Cherry,Male,C,Computer Science,10.2,96.7,50.3
+STU1200,Melissa Brewer,Female,C,Computer Science,16.8,68.0,82.4
+STU1014,Dylan Miller,Male,B,English,12.8,81.5,60.8
+STU1053,Mark Perez,Female,C,Computer Science,9.2,91.2,49.6
+STU1165,John Anderson,Female,B,Science,16.7,89.9,70.9
+STU1069,William Baker,Female,C,Science,10.4,90.0,70.5
+STU1076,Angela Lopez,Female,C,Computer Science,7.1,78.5,51.7
+STU1286,Joseph Knight,Male,A,Mathematics,14.5,83.0,66.7
+STU1129,Megan Orr,Female,C,Computer Science,7.0,90.8,80.6
+STU1159,Jamie Smith,Female,C,Science,10.4,100.0,74.7
+STU1017,Derek Zuniga,Female,B,Science,12.8,90.8,82.8
+STU1126,Michelle Evans,Female,A,History,16.7,76.6,48.7
+STU1290,David Smith,Male,B,Computer Science,16.1,81.3,72.2
+STU1083,Paul Jones,Male,B,English,11.8,85.5,81.0
+STU1254,Cynthia Moore,Male,B,English,12.0,88.7,77.5
+STU1190,Debra Morton,Male,A,English,6.5,66.9,78.7
+STU1136,Robert Potter,Female,C,Science,6.3,93.8,63.7
+STU1120,Larry Dixon,Female,B,Mathematics,8.4,88.4,69.8
+STU1088,Lisa Archer,Female,B,Science,13.1,94.2,75.5
+STU1280,Amanda Jones,Female,A,History,11.6,88.9,73.9
+STU1162,Lindsey Walker,Female,C,Mathematics,1.0,81.3,72.5
+STU1212,Melissa Martinez,Female,C,Mathematics,12.9,72.7,71.0
+STU1049,Eric Carney,Male,A,Science,10.4,82.7,61.2
+STU1289,Briana Murray,Female,A,History,10.9,100.0,84.9
+STU1090,Matthew Mcmillan,Male,B,English,17.3,68.2,72.2
+STU1149,Stephanie Manning,Male,B,Science,6.8,89.6,68.64270833333333
+STU1258,Denise Davenport,Female,B,History,8.1,82.4,76.3
+STU1261,Desiree Tyler,Female,A,Computer Science,12.8,84.8,80.8
+STU1238,Sara Johnston,Female,B,History,18.4,71.4,80.3
+STU1229,Lori Guerrero,Female,C,History,14.6,91.1,88.1
+STU1024,Matthew Foster,Male,B,History,3.3,100.0,75.5
+STU1228,Michael Bradshaw,Female,A,Science,24.7,89.6,74.9
+STU1118,Victor Baker,Female,A,Science,13.2,93.0,87.6
+STU1103,Christine Wright,Male,C,English,16.7,76.7,63.5
+STU1005,Connie Lawrence,Male,A,Science,14.7,90.3,79.8
+STU1058,Brent Jordan,Male,A,English,11.5,69.7,68.64270833333333
+STU1187,Samantha Garcia,Female,C,Computer Science,12.4,81.0,68.6
+STU1306,Edward Burgess,Female,B,Mathematics,18.2,94.3,69.7
+STU1202,Elizabeth Perkins,Male,B,Computer Science,18.9,72.7,78.3
+STU1003,Daniel Wagner,Female,A,Mathematics,4.0,92.2,52.2
+STU1292,Jeremy Reed,Female,B,Mathematics,13.2,74.7,47.2
+STU1178,Lawrence Adkins,Female,A,Computer Science,7.6,87.7,60.0
+STU1315,Jordan Chambers,Female,A,History,15.4,79.3,68.64270833333333
+STU1251,Olivia Harris,Male,A,History,14.6,80.0,82.0
+STU1143,Christopher Rubio,Male,A,History,15.8,76.3,76.9
+STU1152,Denise Jones,Male,B,English,14.4,94.3,66.9
+STU1177,Michael Wang,Male,B,Mathematics,12.5,87.1,55.2
+STU1219,Bailey Duran DDS,Female,A,History,14.2,82.7,68.64270833333333
+STU1251,Olivia Harris,Male,A,English,14.6,80.0,71.6
+STU1125,Erin Edwards,Male,C,Mathematics,20.1,94.4,78.0
+STU1009,Ryan Munoz,Female,A,Science,10.5,90.1,60.7
+STU1209,Brian Lee,Male,A,English,16.2,73.5,58.0
+STU1132,Mary Marshall,Male,B,Computer Science,9.7,76.5,32.3
+STU1243,Brandon Bailey MD,Male,C,English,11.3,90.6,83.5
+STU1041,Fred Smith,Male,B,History,4.8,81.0,62.5
+STU1218,Justin Torres,Female,C,Science,13.1,85.7,68.8
+STU1300,Tanner Mitchell DDS,Male,B,Mathematics,5.8,73.7,49.3
+STU1281,Tammie Bright,Male,B,Science,12.1,91.8,83.1
+STU1204,Erin Warner,Female,A,English,3.8,91.5,68.64270833333333
+STU1028,Zachary Hicks,Female,B,Science,13.0,91.1,73.2
+STU1059,John Daniel,Male,C,Computer Science,12.2,84.4,80.9
+STU1201,Ricky Davis II,Male,C,Mathematics,16.9,80.9,58.1
+STU1155,Michelle Brown,Male,A,Mathematics,12.6,92.2,86.0
+STU1229,Lori Guerrero,Female,C,Computer Science,14.6,91.1,88.0
+STU1267,Colin Terry,Female,A,Computer Science,5.8,84.1,39.7
+STU1008,Gabrielle Davis,Female,C,Mathematics,7.9,75.0,54.8
+STU1208,Dr. William Warren,Male,B,Science,12.9,82.8,87.6
+STU1221,Jeremy Dalton,Female,A,Science,6.3,81.6,47.4
+STU1047,Shane Henderson,Female,A,Science,10.5,96.4,70.4
+STU1026,Justin Baker,Male,B,History,16.4,86.0,81.0
+STU1256,Susan Murray MD,Female,B,Mathematics,8.6,84.8,60.2
+STU1257,Kathleen Moran,Female,B,Science,12.7,79.3,70.2
+STU1082,Michael Evans,Male,B,English,11.1,92.1,54.2
+STU1029,Anthony Rodriguez,Male,B,Computer Science,1.1,69.8,52.3
+STU1170,Jamie Walton,Female,B,English,17.3,93.2,76.3
+STU1251,Olivia Harris,Male,A,Science,14.6,80.0,79.1
+STU1020,Margaret Hawkins DDS,Female,B,Computer Science,19.4,98.4,93.8
+STU1133,Daniel Kennedy,Male,C,Science,10.5,86.0,79.1
+STU1037,Cassandra Gaines,Male,B,Computer Science,3.7,81.7,48.0
+STU1038,Elizabeth Fowler,Female,B,Computer Science,12.0,100.0,68.64270833333333
+STU1084,Zachary Ferrell,Male,B,Science,6.7,97.2,65.5
+STU1123,Michelle Harmon,Male,A,Mathematics,13.0,78.0,61.6
+STU1060,Victoria Garcia,Male,C,Mathematics,14.6,93.2,60.3
+STU1006,Abigail Shaffer,Male,A,Computer Science,17.3,100.0,81.0
+STU1310,Dr. Paul Morgan,Male,A,Science,16.9,69.4,76.5
+STU1231,Susan Serrano,Male,B,History,11.3,88.2,62.8
+STU1137,Courtney Gonzalez,Female,A,Computer Science,13.3,75.5,69.8
+STU1270,Jasmin Alvarado,Female,A,Computer Science,13.4,87.0,64.8
+STU1282,Jessica Garcia,Male,B,Computer Science,8.5,79.2,68.8
+STU1212,Melissa Martinez,Female,C,Computer Science,12.9,72.7,72.0
+STU1310,Dr. Paul Morgan,Male,A,Mathematics,16.9,69.4,75.0
+STU1144,Amber Wright,Male,C,History,17.5,97.1,71.9
+STU1141,David Douglas Jr.,Male,C,Computer Science,10.0,74.4,51.4
+STU1293,Margaret Coleman,Male,C,Mathematics,13.3,79.7,86.8
+STU1092,Denise Jacobs,Female,C,History,7.6,76.3,58.5
+STU1302,Megan Le,Female,C,History,18.6,80.0,75.8
+STU1272,Jonathan Lawrence,Female,B,Mathematics,11.3,94.9,64.2
+STU1049,Eric Carney,Male,A,English,10.4,82.7,75.1
+STU1261,Desiree Tyler,Female,A,Science,12.8,84.8,60.5
+STU1198,Adam Vaughan,Female,B,Computer Science,9.9,92.3,56.1
+STU1079,Lisa Barnes,Male,A,Mathematics,0.0,87.8,45.1
+STU1276,Wayne Morgan,Female,B,History,10.2,87.8,76.0
+STU1316,Lauren Carson,Male,C,English,8.9,93.0,83.7
+STU1281,Tammie Bright,Male,B,Computer Science,12.1,91.8,56.6
+STU1086,Shirley Suarez,Female,A,Science,8.1,79.9,49.5
+STU1188,Madison Poole,Female,C,Science,9.6,81.4,64.4
+STU1315,Jordan Chambers,Female,A,English,15.4,79.3,71.0
+STU1271,Veronica Simpson,Female,A,Mathematics,10.7,74.4,61.5
+STU1185,Dr. Hannah Patterson,Female,B,Science,18.2,89.1,64.5
+STU1118,Victor Baker,Female,A,English,13.2,93.0,86.6
+STU1198,Adam Vaughan,Female,B,English,9.9,92.3,75.9
+STU1203,Joseph Coleman,Female,C,English,17.0,83.2,75.2
+STU1044,Angelica Tucker,Male,B,English,6.5,74.1,66.7
+STU1306,Edward Burgess,Female,B,Computer Science,18.2,94.3,59.0
+STU1023,Tommy Walter,Male,A,English,10.3,67.5,73.9
+STU1068,James Brown,Male,A,History,23.9,70.9,91.4
+STU1243,Brandon Bailey MD,Male,C,History,11.3,90.6,64.7
+STU1155,Michelle Brown,Male,A,Computer Science,12.6,92.2,59.2
+STU1027,Stephanie Ross,Female,A,Computer Science,11.3,86.8,73.9
+STU1301,Heather Fields,Female,C,Computer Science,7.9,90.6,75.5
+STU1156,Joshua Perry,Female,C,English,9.0,90.0,63.1
+STU1050,Jessica Holmes,Female,C,History,9.8,95.6,69.0
+STU1126,Michelle Evans,Female,A,Science,16.7,76.6,74.8
+STU1188,Madison Poole,Female,C,Computer Science,9.6,81.4,59.6
+STU1040,Paula Moreno,Male,A,History,17.6,69.4,92.2
+STU1072,Brittney Phillips,Male,A,English,16.3,82.4,61.4
+STU1315,Jordan Chambers,Female,A,Computer Science,15.4,79.3,68.8
+STU1299,Amber Obrien,Male,A,Computer Science,20.8,92.5,58.3
+STU1181,Tina Sanders,Male,B,Science,14.8,85.5,100.0
+STU1201,Ricky Davis II,Male,C,Science,16.9,80.9,70.0
+STU1256,Susan Murray MD,Female,B,Science,8.6,84.8,80.4
+STU1239,Yvonne Chambers,Male,C,Mathematics,7.9,81.8,51.8
+STU1112,Julia Torres,Female,A,English,7.9,90.6,84.9
+STU1068,James Brown,Male,A,Computer Science,23.9,70.9,72.1
+STU1316,Lauren Carson,Male,C,Computer Science,8.9,93.0,81.2
+STU1230,Jessica Stephens,Female,A,Mathematics,9.1,75.6,59.1
+STU1313,Tracy Ballard,Female,B,History,18.7,100.0,76.1
+STU1171,Darlene Miller,Male,A,Science,7.8,70.1,41.6
+STU1063,Donald Wright,Male,A,Mathematics,8.9,82.9,57.0
+STU1298,Keith Jennings,Female,C,Science,3.7,75.7,84.0
+STU1123,Michelle Harmon,Male,A,History,13.0,78.0,81.4
+STU1097,Deborah Figueroa,Male,A,English,19.9,74.5,62.4
+STU1313,Tracy Ballard,Female,B,Mathematics,18.7,100.0,78.8
+STU1164,Michael Powell,Male,B,Science,10.6,78.1,78.9
+STU1111,Shannon Walker,Male,C,Science,9.9,79.0,59.0
+STU1046,John Pierce,Male,B,Mathematics,15.7,67.4,69.5
+STU1041,Fred Smith,Male,B,Computer Science,4.8,81.0,83.0
+STU1102,Rebecca Valencia,Male,A,Computer Science,2.4,83.3,60.3
+STU1115,Diana May,Female,C,History,15.4,83.3,70.6
+STU1208,Dr. William Warren,Male,B,Computer Science,12.9,82.8,85.6
+STU1030,Rebecca Henderson,Female,A,Mathematics,9.6,84.9,75.7
+STU1254,Cynthia Moore,Male,B,Mathematics,12.0,84.82219387755103,29.4
+STU1297,William Barrett,Male,B,History,7.3,84.0,78.6
+STU1053,Mark Perez,Female,C,Science,9.2,91.2,36.4
+STU1195,Allen Rosales,Male,B,Science,16.1,79.7,97.0
+STU1157,Jason Stein,Female,C,Computer Science,14.9,93.6,68.8
+STU1177,Michael Wang,Male,B,History,12.5,87.1,73.7
+STU1295,John Young,Female,C,Computer Science,7.0,96.3,70.0
+STU1249,Kimberly Gutierrez,Female,C,History,2.8,78.1,74.3
+STU1039,Brittany Farmer,Male,B,Computer Science,14.0,84.82219387755103,78.6
+STU1096,Aaron Wise,Female,A,Mathematics,9.8,74.9,68.64270833333333
+STU1272,Jonathan Lawrence,Female,B,English,11.3,94.9,70.8
+STU1317,Ashley Hall,Male,A,English,9.9,86.8,60.2
+STU1087,Christopher Bass,Female,C,History,10.2,60.2,53.9
+STU1101,Cameron Parker,Female,C,Computer Science,5.5,91.8,51.9
+STU1305,Kevin Oconnor,Female,A,Mathematics,4.9,83.9,65.7
+STU1142,Patricia Rodriguez,Male,A,Science,9.0,50.2,50.7
+STU1119,Jeffrey Chandler,Female,A,Mathematics,13.4,95.5,63.8
+STU1149,Stephanie Manning,Male,B,English,6.8,89.6,49.4
+STU1181,Tina Sanders,Male,B,History,14.8,85.5,84.7
+STU1287,Carolyn Miller,Female,A,Mathematics,6.7,98.2,42.8
+STU1006,Abigail Shaffer,Male,A,English,17.3,100.0,91.1
+STU1088,Lisa Archer,Female,B,Computer Science,13.1,94.2,94.7
+STU1116,William Herrera,Female,A,History,14.0,81.3,70.0
+STU1141,David Douglas Jr.,Male,C,History,10.0,74.4,74.4
+STU1262,Timothy Romero,Male,C,Computer Science,24.8,90.2,89.5
+STU1294,Ryan Gonzalez,Male,A,English,20.2,91.2,64.3
+STU1144,Amber Wright,Male,C,English,17.5,97.1,93.1
+STU1300,Tanner Mitchell DDS,Male,B,Science,5.8,73.7,61.1
+STU1001,Noah Rhodes,Female,B,English,13.6,90.5,73.8
+STU1136,Robert Potter,Female,C,Mathematics,6.3,93.8,60.3
+STU1120,Larry Dixon,Female,B,Science,8.4,88.4,60.1
+STU1111,Shannon Walker,Male,C,Computer Science,9.9,79.0,46.7
+STU1159,Jamie Smith,Female,C,Mathematics,10.4,100.0,74.3
+STU1156,Joshua Perry,Female,C,History,9.0,90.0,45.4
+STU1224,Matthew Moore,Male,B,Science,12.9,87.7,72.3
+STU1199,Nathan Freeman,Female,B,Science,9.2,95.8,79.4
+STU1187,Samantha Garcia,Female,C,History,12.4,81.0,60.8
+STU1157,Jason Stein,Female,C,Science,14.9,93.6,91.3
+STU1157,Jason Stein,Female,C,English,14.9,93.6,71.0
+STU1204,Erin Warner,Female,A,History,3.8,91.5,69.1
+STU1134,Rebecca Jackson,Female,C,History,4.4,67.5,69.0
+STU1195,Allen Rosales,Male,B,Mathematics,16.1,79.7,80.1
+STU1303,Sara Fuller,Female,A,Science,3.2,87.1,56.9
+STU1181,Tina Sanders,Male,B,Computer Science,14.8,85.5,64.2
+STU1285,Elaine Brooks,Male,C,History,11.3,94.5,78.0
+STU1036,Sherri Baker,Male,C,Science,10.6,86.8,68.64270833333333
+STU1207,Cathy Robinson,Female,B,Computer Science,9.4,98.1,71.9
+STU1245,Donna Landry,Female,A,History,5.4,95.0,66.4
+STU1004,Cristian Santos,Male,A,Science,5.2,80.3,56.8
+STU1243,Brandon Bailey MD,Male,C,Computer Science,11.3,90.6,41.6
+STU1247,Frank Cordova,Female,B,Mathematics,11.2,84.7,45.0
+STU1172,Joshua Cooke,Female,B,English,4.1,85.2,83.0
+STU1166,Alyssa Long,Male,A,History,10.7,89.2,83.7
+STU1100,Sandra Aguilar,Male,A,Science,19.0,74.3,67.8
+STU1271,Veronica Simpson,Female,A,History,10.7,74.4,57.2
+STU1263,Diane Evans,Female,B,English,6.5,100.0,83.9
+STU1012,Lisa Hensley,Female,C,Science,12.6,88.8,67.6
+STU1201,Ricky Davis II,Male,C,Computer Science,16.9,80.9,81.7
+STU1250,Isaiah Avila,Male,C,Science,6.9,100.0,55.2
+STU1029,Anthony Rodriguez,Male,B,History,1.1,69.8,65.9
+STU1162,Lindsey Walker,Female,C,English,1.0,81.3,55.0
+STU1304,Maria Parker,Female,A,English,15.8,95.9,75.2
+STU1095,Anna Henderson,Male,A,Mathematics,17.1,77.0,74.7
+STU1103,Christine Wright,Male,C,Mathematics,16.7,76.7,62.9
+STU1309,Dawn Summers,Male,C,History,9.3,76.0,81.8
+STU1130,Elizabeth Kelley,Male,A,History,13.4,90.4,73.5
+STU1098,Jessica Smith,Male,B,English,10.1,65.7,76.4
+STU1024,Matthew Foster,Male,B,Computer Science,3.3,100.0,59.7
+STU1168,Joel Williams,Male,B,Mathematics,8.6,82.7,83.5
+STU1001,Noah Rhodes,Female,B,Science,13.6,90.5,51.2
+STU1141,David Douglas Jr.,Male,C,Science,10.0,74.4,74.2
+STU1061,Gerald Hensley,Male,A,History,18.0,84.82219387755103,69.0
+STU1291,Stephanie Byrd,Male,A,Computer Science,7.3,87.0,66.7
+STU1231,Susan Serrano,Male,B,Mathematics,11.3,88.2,59.0
+STU1282,Jessica Garcia,Male,B,English,8.5,79.2,52.3
+STU1074,Amy Silva,Female,B,Mathematics,12.1,89.1,83.5
+STU1171,Darlene Miller,Male,A,Mathematics,7.8,70.1,65.5
+STU1085,Daniel Baker,Male,C,English,8.7,78.2,54.3
+STU1174,Nicole Herring,Female,B,Mathematics,10.8,84.82219387755103,68.64270833333333
+STU1133,Daniel Kennedy,Male,C,Computer Science,10.5,86.0,68.64270833333333
+STU1027,Stephanie Ross,Female,A,Science,11.3,86.8,66.1
+STU1304,Maria Parker,Female,A,Science,15.8,95.9,86.8
+STU1019,Carla Gray,Male,A,History,10.7,77.0,50.3
+STU1086,Shirley Suarez,Female,A,English,8.1,79.9,71.2
+STU1102,Rebecca Valencia,Male,A,History,2.4,83.3,55.0
+STU1287,Carolyn Miller,Female,A,English,6.7,98.2,55.5
+STU1269,Patrick Thornton,Male,A,History,13.0,77.7,81.8
+STU1080,Kelly Donovan,Female,B,Computer Science,7.9,71.5,70.3
+STU1122,April Frost,Male,B,Science,14.6,77.9,71.3
+STU1283,Shelia Wallace,Male,B,Science,8.4,95.9,68.64270833333333
+STU1164,Michael Powell,Male,B,Mathematics,10.6,78.1,32.8
+STU1216,Rodney Morales,Male,B,Science,20.9,77.9,68.64270833333333
+STU1279,Nathan Malone,Female,C,Mathematics,8.1,88.6,67.4
+STU1077,Megan Young,Male,A,Mathematics,12.4,95.4,60.5
+STU1000,Allison Hill,Male,B,English,19.6,68.7,76.5
+STU1199,Nathan Freeman,Female,B,Mathematics,9.2,95.8,61.3
+STU1148,Kathy Rivas,Male,A,English,3.1,68.6,61.5
+STU1097,Deborah Figueroa,Male,A,Computer Science,19.9,74.5,83.6
+STU1195,Allen Rosales,Male,B,English,16.1,79.7,60.2
+STU1237,David Davis,Male,A,English,15.1,77.4,70.1
+STU1157,Jason Stein,Female,C,Mathematics,14.9,93.6,63.6
+STU1230,Jessica Stephens,Female,A,Computer Science,9.1,75.6,69.7
+STU1037,Cassandra Gaines,Male,B,English,3.7,81.7,77.2
+STU1182,Angela Vaughn,Female,C,Mathematics,7.6,97.1,65.1
+STU1000,Allison Hill,Male,B,History,19.6,68.7,62.2
+STU1009,Ryan Munoz,Female,A,Mathematics,10.5,90.1,67.6
+STU1211,Denise Mccann,Female,A,History,0.4,91.3,63.4
+STU1295,John Young,Female,C,English,7.0,96.3,64.8
+STU1085,Daniel Baker,Male,C,Science,8.7,78.2,66.1
+STU1147,Stephanie Salazar,Male,A,Mathematics,24.2,73.7,41.4
+STU1216,Rodney Morales,Male,B,History,20.9,77.9,62.4
+STU1265,Joshua Reed,Female,A,English,0.0,85.4,65.7
+STU1308,Kiara Mcintyre,Female,C,Computer Science,3.2,66.4,48.5
+STU1083,Paul Jones,Male,B,Computer Science,11.8,85.5,73.1
+STU1116,William Herrera,Female,A,Science,14.0,81.3,79.7
+STU1114,Garrett Lin,Female,A,Computer Science,0.0,80.0,46.1
+STU1060,Victoria Garcia,Male,C,English,14.6,93.2,87.7
+STU1031,James Ferrell,Male,C,Computer Science,18.7,78.4,83.0
+STU1086,Shirley Suarez,Female,A,History,8.1,79.9,82.8
+STU1011,Jamie Arnold,Female,A,English,22.2,93.1,86.6
+STU1029,Anthony Rodriguez,Male,B,English,1.1,69.8,62.3
+STU1266,Kimberly Gibson,Female,A,History,1.6,82.3,45.9
+STU1004,Cristian Santos,Male,A,History,5.2,80.3,68.2
+STU1207,Cathy Robinson,Female,B,Mathematics,9.4,98.1,68.7
+STU1127,Jason Powell,Female,A,Science,8.2,86.6,63.5
+STU1104,Richard Henson,Female,B,History,12.1,100.0,61.4
+STU1115,Diana May,Female,C,English,15.4,83.3,73.3
+STU1139,Angel Perry,Female,C,Science,3.9,84.9,48.9
+STU1140,Cheyenne Horton,Female,A,Science,11.3,91.9,78.4
+STU1304,Maria Parker,Female,A,Mathematics,15.8,95.9,68.4
+STU1211,Denise Mccann,Female,A,Computer Science,0.4,91.3,15.2
+STU1053,Mark Perez,Female,C,English,9.2,91.2,72.5
+STU1057,Richard Aguirre,Male,A,Science,0.6,84.82219387755103,53.8
+STU1056,Timothy Duncan,Male,A,History,12.3,80.5,68.3
+STU1284,Stephanie Williams,Female,B,English,12.5,86.1,75.1
+STU1284,Stephanie Williams,Female,B,History,12.5,86.1,66.4
+STU1006,Abigail Shaffer,Male,A,History,17.3,100.0,75.4
+STU1293,Margaret Coleman,Male,C,History,13.3,79.7,60.7
+STU1271,Veronica Simpson,Female,A,English,10.7,74.4,75.8
+STU1273,Shelly Alexander,Female,C,History,14.6,91.2,63.3
+STU1108,Evelyn Galvan,Male,B,Mathematics,9.7,69.3,43.8
+STU1019,Carla Gray,Male,A,Mathematics,10.7,77.0,35.3
+STU1096,Aaron Wise,Female,A,History,9.8,74.9,45.1
+STU1217,Mark Brown,Female,A,English,15.0,78.3,64.2
+STU1111,Shannon Walker,Male,C,English,9.9,79.0,89.3
+STU1155,Michelle Brown,Male,A,English,12.6,92.2,68.7
+STU1191,Karen Graham,Female,B,Computer Science,7.9,94.7,52.5
+STU1023,Tommy Walter,Male,A,Science,10.3,67.5,89.9
+STU1236,Andrew Reynolds,Male,C,Science,10.9,88.7,52.9
+STU1025,Judy Baker,Female,B,Science,19.2,82.0,64.0
+STU1303,Sara Fuller,Female,A,English,3.2,87.1,81.5
+STU1260,Katie Suarez,Female,A,Science,11.4,100.0,57.9
+STU1001,Noah Rhodes,Female,B,History,13.6,90.5,68.64270833333333
+STU1043,Anthony Humphrey,Female,B,History,11.6,90.3,85.6
+STU1073,Lauren Daniels,Female,C,Science,7.1,86.3,71.1
+STU1239,Yvonne Chambers,Male,C,English,7.9,81.8,64.7
+STU1235,Kathryn Snyder,Female,C,English,0.4,84.5,59.0
+STU1317,Ashley Hall,Male,A,Mathematics,9.9,86.8,68.1
+STU1196,Daniel Salinas,Female,C,Mathematics,18.4,83.7,54.5
+STU1268,Cynthia Rowe,Male,A,Computer Science,6.1,83.2,62.0
+STU1224,Matthew Moore,Male,B,Computer Science,12.9,87.7,100.0
+STU1161,Jennifer Adkins,Female,B,Science,17.2,89.8,84.7
+STU1117,Ashley Waller,Male,B,Science,11.6,73.3,80.4
+STU1232,Christopher Parker,Female,A,History,17.4,97.5,66.2
+STU1206,Bryan Herrera,Male,B,History,6.7,96.2,66.6
+STU1024,Matthew Foster,Male,B,Mathematics,3.3,100.0,50.9
+STU1078,Steve Sanchez,Male,B,Mathematics,19.6,93.7,78.3
+STU1287,Carolyn Miller,Female,A,Science,6.7,98.2,67.2
+STU1244,Shannon Rivera,Male,C,Mathematics,12.0,84.82219387755103,70.1
+STU1258,Denise Davenport,Female,B,English,8.1,82.4,72.8
+STU1039,Brittany Farmer,Male,B,Science,14.0,84.5,60.8
+STU1084,Zachary Ferrell,Male,B,Computer Science,6.7,97.2,82.5
+STU1162,Lindsey Walker,Female,C,Computer Science,1.0,81.3,49.0
+STU1233,Laura Roberts,Male,C,Science,9.1,89.9,56.8
+STU1221,Jeremy Dalton,Female,A,Computer Science,6.3,81.6,55.3
+STU1171,Darlene Miller,Male,A,History,7.8,70.1,68.64270833333333
+STU1106,Sharon Cherry,Male,C,Science,10.2,96.7,61.9
+STU1257,Kathleen Moran,Female,B,Computer Science,12.7,79.3,61.1
+STU1021,Patty Perez,Male,A,Science,16.4,76.2,43.2
+STU1015,Brian Ramirez,Male,C,Mathematics,17.8,87.0,68.64270833333333
+STU1133,Daniel Kennedy,Male,C,Mathematics,10.5,86.0,62.1
+STU1002,Angie Henderson,Female,A,Science,10.4,100.0,73.0
+STU1116,William Herrera,Female,A,Mathematics,14.0,81.3,64.8
+STU1089,Aimee Montoya,Male,A,English,16.6,88.1,69.8
+STU1194,John Bishop,Male,A,Mathematics,10.3,88.7,68.64270833333333
+STU1092,Denise Jacobs,Female,C,Science,7.6,76.3,77.2
+STU1313,Tracy Ballard,Female,B,English,18.7,100.0,90.9
+STU1011,Jamie Arnold,Female,A,History,22.2,93.1,80.2
+STU1167,Alyssa Day,Male,A,History,18.5,89.0,56.3
+STU1020,Margaret Hawkins DDS,Female,B,Science,19.4,98.4,71.5
+STU1260,Katie Suarez,Female,A,Computer Science,11.4,100.0,87.4
+STU1075,Sarah Moore,Female,C,Science,16.8,65.7,74.7
+STU1166,Alyssa Long,Male,A,Science,10.7,89.2,65.8
+STU1189,Jessica Gross,Male,A,Computer Science,14.0,86.7,77.8
+STU1099,Stephen Mckee,Male,A,Mathematics,8.7,72.9,60.3
+STU1187,Samantha Garcia,Female,C,Science,12.4,81.0,74.4
+STU1071,Whitney Peters,Male,B,History,1.0,97.8,59.1
+STU1137,Courtney Gonzalez,Female,A,History,13.3,75.5,70.4
+STU1296,Laura Haney,Female,A,English,8.7,100.0,87.2
+STU1041,Fred Smith,Male,B,English,4.8,81.0,86.1
+STU1010,Monica Herrera,Male,B,Mathematics,13.2,83.4,61.3
+STU1014,Dylan Miller,Male,B,Science,12.8,81.5,73.3
+STU1050,Jessica Holmes,Female,C,Computer Science,9.8,95.6,48.4
+STU1187,Samantha Garcia,Female,C,Mathematics,12.4,81.0,78.1
+STU1057,Richard Aguirre,Male,A,History,0.6,91.3,69.2
+STU1033,Nathan Maldonado,Female,B,Mathematics,13.7,94.9,55.1
+STU1066,Tracy House,Male,C,Computer Science,9.3,80.3,83.0
+STU1117,Ashley Waller,Male,B,English,11.6,73.3,63.2
+STU1094,John Whitehead,Female,A,Mathematics,23.9,82.0,64.9
+STU1312,Shannon Ramsey,Male,C,Mathematics,10.3,83.9,68.64270833333333
+STU1280,Amanda Jones,Female,A,Mathematics,11.6,88.9,64.6
+STU1226,Kirk Carter,Female,A,Science,11.5,92.1,73.7
+STU1234,Michael Lyons,Male,A,Computer Science,16.3,74.7,69.7
+STU1307,Carlos Ryan,Male,A,Mathematics,1.2,93.7,40.5
+STU1302,Megan Le,Female,C,Science,18.6,80.0,74.9
+STU1087,Christopher Bass,Female,C,English,10.2,60.2,56.5
+STU1112,Julia Torres,Female,A,Science,7.9,90.6,66.2
+STU1310,Dr. Paul Morgan,Male,A,Computer Science,16.9,69.4,83.6
+STU1125,Erin Edwards,Male,C,Science,20.1,94.4,68.8
+STU1232,Christopher Parker,Female,A,Computer Science,17.4,97.5,74.8
+STU1006,Abigail Shaffer,Male,A,Science,17.3,100.0,91.7
+STU1261,Desiree Tyler,Female,A,Mathematics,12.8,84.8,50.8
+STU1115,Diana May,Female,C,Mathematics,15.4,83.3,68.64270833333333
+STU1255,Kristen Davis,Female,A,English,12.8,84.82219387755103,78.2
+STU1139,Angel Perry,Female,C,Mathematics,3.9,84.9,42.4
+STU1316,Lauren Carson,Male,C,Science,8.9,93.0,61.1
+STU1175,Alex Hernandez,Male,C,English,16.1,71.5,94.4
+STU1274,Joyce Bowen,Female,A,Computer Science,16.2,80.1,94.6
+STU1044,Angelica Tucker,Male,B,Mathematics,6.5,74.1,44.7
+STU1149,Stephanie Manning,Male,B,History,6.8,89.6,73.5
+STU1248,Jose Travis,Female,B,Mathematics,17.4,83.3,93.8
+STU1154,Brenda Hall,Female,B,English,11.4,89.1,81.0
+STU1264,Yvonne Burns,Female,C,Computer Science,18.9,76.2,63.8
+STU1017,Derek Zuniga,Female,B,Mathematics,12.8,90.8,51.4
+STU1100,Sandra Aguilar,Male,A,Computer Science,19.0,74.3,84.5
+STU1132,Mary Marshall,Male,B,History,9.7,76.5,77.9
+STU1063,Donald Wright,Male,A,Science,8.9,82.9,40.9
+STU1225,Benjamin Smith,Male,B,English,12.5,82.7,70.9
+STU1253,Barbara Dudley,Male,B,Computer Science,11.2,74.1,63.7
+STU1201,Ricky Davis II,Male,C,History,16.9,84.82219387755103,68.9
+STU1164,Michael Powell,Male,B,English,10.6,78.1,85.3
+STU1162,Lindsey Walker,Female,C,Science,1.0,81.3,47.1
+STU1297,William Barrett,Male,B,Computer Science,7.3,84.0,57.0
+STU1055,Michael Lewis,Female,C,English,11.0,95.6,66.1
+STU1131,Dustin Jordan,Male,C,Mathematics,0.0,95.8,38.0
+STU1045,Philip Cannon,Female,C,History,14.4,94.3,67.7
+STU1216,Rodney Morales,Male,B,Computer Science,20.9,77.9,68.1
+STU1233,Laura Roberts,Male,C,English,9.1,89.9,74.9
+STU1317,Ashley Hall,Male,A,History,9.9,86.8,70.5
+STU1242,Kevin Walters,Female,B,Mathematics,6.4,69.1,44.0
+STU1277,Marie Christian,Female,C,History,11.7,77.0,85.6
+STU1184,Lindsay Martinez,Male,A,Computer Science,14.5,86.8,86.4
+STU1223,Theresa Clark,Male,A,Science,21.4,84.7,77.8
+STU1016,Holly Wood,Male,A,Mathematics,17.1,70.7,69.8
+STU1279,Nathan Malone,Female,C,Computer Science,8.1,88.6,53.3
+STU1316,Lauren Carson,Male,C,History,8.9,93.0,65.8
+STU1244,Shannon Rivera,Male,C,History,12.0,78.7,57.2
+STU1013,Michele Williams,Male,C,Mathematics,19.8,61.3,94.3
+STU1214,Julie Alexander,Female,C,Computer Science,11.0,94.0,81.9
+STU1007,Gina Moore,Female,C,Mathematics,19.7,100.0,93.9
+STU1191,Karen Graham,Female,B,Mathematics,7.9,94.7,60.3
+STU1165,John Anderson,Female,B,History,16.7,89.9,63.0
+STU1060,Victoria Garcia,Male,C,History,14.6,93.2,69.9
+STU1159,Jamie Smith,Female,C,History,10.4,100.0,73.6
+STU1190,Debra Morton,Male,A,Mathematics,6.5,66.9,43.8
+STU1000,Allison Hill,Male,B,Science,19.6,68.7,80.8
+STU1146,Victoria Larson,Female,C,History,8.4,98.2,71.8
+STU1011,Jamie Arnold,Female,A,Computer Science,22.2,93.1,69.5
+STU1114,Garrett Lin,Female,A,History,0.0,80.0,63.8
+STU1049,Eric Carney,Male,A,Computer Science,10.4,82.7,81.2
+STU1293,Margaret Coleman,Male,C,Science,13.3,79.7,64.6
+STU1024,Matthew Foster,Male,B,Science,3.3,100.0,67.8
+STU1198,Adam Vaughan,Female,B,History,9.9,92.3,60.4
+STU1042,Sherry Decker,Male,C,History,11.4,90.0,77.9
+STU1005,Connie Lawrence,Male,A,History,14.7,90.3,63.5
+STU1229,Lori Guerrero,Female,C,Science,14.6,91.1,60.6
+STU1044,Angelica Tucker,Male,B,Science,6.5,74.1,42.9
+STU1106,Sharon Cherry,Male,C,History,10.2,96.7,61.9
+STU1172,Joshua Cooke,Female,B,Science,4.1,85.2,46.0
+STU1081,Mike Allen,Female,B,Mathematics,7.5,90.9,65.7
+STU1223,Theresa Clark,Male,A,English,21.4,84.7,83.4
+STU1239,Yvonne Chambers,Male,C,History,7.9,81.8,63.2
+STU1216,Rodney Morales,Male,B,Mathematics,20.9,77.9,81.2
+STU1191,Karen Graham,Female,B,English,7.9,94.7,64.9
+STU1113,Crystal Johnson,Female,C,History,9.3,78.8,59.3
+STU1176,Michael Elliott,Female,B,Mathematics,16.5,100.0,99.0
+STU1298,Keith Jennings,Female,C,Computer Science,3.7,75.7,49.5
+STU1067,Carol Tucker,Female,A,English,5.9,93.9,78.6
+STU1084,Zachary Ferrell,Male,B,History,6.7,97.2,60.2
+STU1260,Katie Suarez,Female,A,English,11.4,100.0,87.9
+STU1125,Erin Edwards,Male,C,Computer Science,20.1,94.4,81.8
+STU1277,Marie Christian,Female,C,Mathematics,11.7,77.0,47.4
+STU1169,Daniel Murphy,Female,C,Mathematics,0.8,85.0,40.8
+STU1093,Christina Walters,Female,A,Computer Science,12.0,92.9,54.7
+STU1236,Andrew Reynolds,Male,C,Mathematics,10.9,88.7,80.8
+STU1248,Jose Travis,Female,B,English,17.4,83.3,79.6
+STU1018,Lisa Jackson,Male,A,History,6.9,69.8,52.3
+STU1185,Dr. Hannah Patterson,Female,B,Mathematics,18.2,89.1,63.6
+STU1098,Jessica Smith,Male,B,Computer Science,10.1,65.7,53.6
+STU1319,Connie Brown,Male,C,Science,12.5,72.5,47.1
+STU1139,Angel Perry,Female,C,English,3.9,84.9,68.0
+STU1164,Michael Powell,Male,B,Computer Science,10.6,78.1,47.9
+STU1306,Edward Burgess,Female,B,Science,18.2,94.3,68.6
+STU1313,Tracy Ballard,Female,B,Computer Science,18.7,100.0,58.9
+STU1010,Monica Herrera,Male,B,Computer Science,13.2,83.4,53.9
+STU1242,Kevin Walters,Female,B,Science,6.4,69.1,69.9
+STU1235,Kathryn Snyder,Female,C,Computer Science,0.4,84.5,29.4
+STU1067,Carol Tucker,Female,A,History,5.9,93.9,62.1
+STU1270,Jasmin Alvarado,Female,A,Mathematics,13.4,87.0,42.3
+STU1048,Joshua Blair,Female,A,Computer Science,22.3,71.8,77.8
+STU1156,Joshua Perry,Female,C,Mathematics,9.0,90.0,49.4
+STU1190,Debra Morton,Male,A,History,6.5,66.9,62.8
+STU1070,Jordan Henderson,Female,B,Computer Science,8.9,74.6,53.2
+STU1137,Courtney Gonzalez,Female,A,English,13.3,75.5,77.9
+STU1234,Michael Lyons,Male,A,English,16.3,74.7,74.5
+STU1195,Allen Rosales,Male,B,History,16.1,79.7,63.6
+STU1247,Frank Cordova,Female,B,Computer Science,11.2,84.7,68.5
+STU1244,Shannon Rivera,Male,C,Science,12.0,78.7,35.7
+STU1062,Connor West,Female,C,English,16.3,89.5,76.8
+STU1059,John Daniel,Male,C,Mathematics,12.2,84.4,94.2
+STU1183,Ashley Barton,Female,A,Computer Science,10.0,70.6,56.6
+STU1147,Stephanie Salazar,Male,A,English,24.2,73.7,77.9
+STU1299,Amber Obrien,Male,A,Science,20.8,92.5,83.9
+STU1126,Michelle Evans,Female,A,Computer Science,16.7,76.6,66.6
+STU1312,Shannon Ramsey,Male,C,History,10.3,83.9,84.7
+STU1089,Aimee Montoya,Male,A,Computer Science,16.6,88.1,59.3
+STU1026,Justin Baker,Male,B,Science,16.4,86.0,77.4
+STU1185,Dr. Hannah Patterson,Female,B,History,18.2,89.1,68.2
+STU1105,Marc Moore,Male,A,Science,12.6,78.4,69.9
+STU1099,Stephen Mckee,Male,A,History,8.7,72.9,53.1
+STU1117,Ashley Waller,Male,B,Computer Science,11.6,73.3,65.6
+STU1172,Joshua Cooke,Female,B,History,4.1,85.2,68.9
+STU1180,Alexander Collins,Male,A,Computer Science,12.8,90.4,71.8
+STU1050,Jessica Holmes,Female,C,Mathematics,9.8,95.6,69.7
+STU1220,Courtney Mills,Female,A,History,13.3,94.5,68.64270833333333
+STU1032,Tricia Valencia,Male,A,English,16.9,68.1,78.7
+STU1124,Helen Jones,Male,C,Science,22.2,100.0,78.9
+STU1253,Barbara Dudley,Male,B,English,11.2,74.1,78.2
+STU1088,Lisa Archer,Female,B,History,13.1,94.2,88.9
+STU1019,Carla Gray,Male,A,English,10.7,77.0,84.7
+STU1070,Jordan Henderson,Female,B,English,8.9,74.6,74.3
+STU1085,Daniel Baker,Male,C,History,8.7,78.2,74.6
+STU1288,Lisa Allen,Male,C,History,10.2,89.0,81.2
+STU1125,Erin Edwards,Male,C,History,20.1,94.4,79.4
+STU1101,Cameron Parker,Female,C,Science,5.5,91.8,67.5
+STU1066,Tracy House,Male,C,Mathematics,9.3,80.3,34.9
+STU1198,Adam Vaughan,Female,B,Science,9.9,92.3,67.4
+STU1190,Debra Morton,Male,A,Computer Science,6.5,66.9,52.7
+STU1130,Elizabeth Kelley,Male,A,Computer Science,13.4,90.4,74.5
+STU1065,Amber Kidd,Female,B,Science,14.9,84.2,74.1
+STU1142,Patricia Rodriguez,Male,A,Mathematics,9.0,50.2,50.6
+STU1017,Derek Zuniga,Female,B,History,12.8,90.8,79.8
+STU1022,Ethan Adams,Male,C,Science,9.8,90.7,68.64270833333333
+STU1069,William Baker,Female,C,Computer Science,10.4,90.0,85.0
+STU1245,Donna Landry,Female,A,Computer Science,5.4,95.0,78.2
+STU1090,Matthew Mcmillan,Male,B,Computer Science,17.3,68.2,95.5
+STU1242,Kevin Walters,Female,B,Computer Science,6.4,69.1,41.6
+STU1061,Gerald Hensley,Male,A,Mathematics,18.0,86.3,80.8
+STU1215,Anthony Everett,Male,A,Science,12.2,82.9,41.7
+STU1081,Mike Allen,Female,B,Science,7.5,90.9,65.3
+STU1286,Joseph Knight,Male,A,History,14.5,83.0,68.64270833333333
+STU1013,Michele Williams,Male,C,Computer Science,19.8,61.3,69.7
+STU1105,Marc Moore,Male,A,Computer Science,12.6,78.4,66.5
+STU1040,Paula Moreno,Male,A,Science,17.6,69.4,68.64270833333333
+STU1269,Patrick Thornton,Male,A,Science,13.0,77.7,85.2
+STU1256,Susan Murray MD,Female,B,History,8.6,84.8,68.7
+STU1066,Tracy House,Male,C,Science,9.3,80.3,59.2
+STU1136,Robert Potter,Female,C,History,6.3,93.8,59.0
+STU1012,Lisa Hensley,Female,C,Mathematics,12.6,88.8,68.64270833333333
+STU1200,Melissa Brewer,Female,C,Mathematics,16.8,68.0,60.2
+STU1104,Richard Henson,Female,B,Computer Science,12.1,100.0,43.4
+STU1139,Angel Perry,Female,C,Computer Science,3.9,84.9,52.6
+STU1097,Deborah Figueroa,Male,A,History,19.9,74.5,65.5
+STU1205,David Martinez,Male,A,English,13.4,94.9,75.5
+STU1145,Joyce Solis,Male,A,History,15.9,88.4,86.2
+STU1153,Devon Flores,Male,C,Science,19.9,89.2,76.7
+STU1046,John Pierce,Male,B,Computer Science,15.7,67.4,55.1
+STU1094,John Whitehead,Female,A,Science,23.9,82.0,77.5
+STU1266,Kimberly Gibson,Female,A,Science,1.6,82.3,77.3
+STU1219,Bailey Duran DDS,Female,A,English,14.2,82.7,66.8
+STU1265,Joshua Reed,Female,A,Computer Science,0.0,84.82219387755103,43.7
+STU1308,Kiara Mcintyre,Female,C,Mathematics,3.2,66.4,70.6
+STU1065,Amber Kidd,Female,B,English,14.9,84.2,75.6
+STU1112,Julia Torres,Female,A,Computer Science,7.9,90.6,53.2
+STU1257,Kathleen Moran,Female,B,Mathematics,12.7,79.3,65.3
+STU1095,Anna Henderson,Male,A,Computer Science,17.1,84.82219387755103,73.5
+STU1199,Nathan Freeman,Female,B,English,9.2,95.8,62.7
+STU1319,Connie Brown,Male,C,History,12.5,72.5,78.6
+STU1026,Justin Baker,Male,B,English,16.4,86.0,90.0
+STU1110,Richard Rodriguez,Male,A,Mathematics,10.1,79.8,63.5
+STU1146,Victoria Larson,Female,C,English,8.4,98.2,63.5
+STU1059,John Daniel,Male,C,History,12.2,84.4,68.5
+STU1234,Michael Lyons,Male,A,History,16.3,74.7,71.2
+STU1109,Sharon Cochran,Male,A,Mathematics,8.9,85.7,51.9
+STU1217,Mark Brown,Female,A,Science,15.0,78.3,60.4
+STU1215,Anthony Everett,Male,A,Mathematics,12.2,82.9,51.3
+STU1192,Debra Christian,Female,C,History,19.5,80.2,80.3
+STU1069,William Baker,Female,C,English,10.4,90.0,67.7
+STU1164,Michael Powell,Male,B,History,10.6,78.1,76.2
+STU1302,Megan Le,Female,C,Mathematics,18.6,80.0,86.8
+STU1273,Shelly Alexander,Female,C,Science,14.6,91.2,67.5
+STU1044,Angelica Tucker,Male,B,Computer Science,6.5,74.1,58.4
+STU1128,Cameron Fisher,Male,A,History,9.2,81.4,63.2
+STU1291,Stephanie Byrd,Male,A,English,7.3,87.0,85.6
+STU1000,Allison Hill,Male,B,Computer Science,19.6,68.7,75.1
+STU1168,Joel Williams,Male,B,Science,8.6,82.7,58.5
+STU1292,Jeremy Reed,Female,B,English,13.2,74.7,59.8
+STU1144,Amber Wright,Male,C,Mathematics,17.5,97.1,46.8
+STU1314,Richard Smith,Female,A,Computer Science,22.8,68.7,62.4
+STU1275,Matthew Moore,Male,B,English,5.4,80.6,66.1
+STU1312,Shannon Ramsey,Male,C,English,10.3,83.9,76.1
+STU1046,John Pierce,Male,B,English,15.7,67.4,59.1
+STU1210,Christopher Smith,Female,C,English,7.5,83.9,60.2
+STU1169,Daniel Murphy,Female,C,English,0.8,85.0,69.4
+STU1314,Richard Smith,Female,A,Science,22.8,68.7,85.9
+STU1153,Devon Flores,Male,C,Computer Science,19.9,89.2,65.9
+STU1275,Matthew Moore,Male,B,Mathematics,5.4,80.6,45.4
+STU1273,Shelly Alexander,Female,C,Computer Science,14.6,91.2,68.3
+STU1283,Shelia Wallace,Male,B,History,8.4,95.9,63.3
+STU1255,Kristen Davis,Female,A,Computer Science,12.8,89.8,53.1
+STU1072,Brittney Phillips,Male,A,Science,16.3,82.4,87.4
+STU1269,Patrick Thornton,Male,A,Computer Science,13.0,77.7,80.5
+STU1070,Jordan Henderson,Female,B,Science,8.9,74.6,68.64270833333333
+STU1231,Susan Serrano,Male,B,Science,11.3,88.2,68.64270833333333
+STU1263,Diane Evans,Female,B,Computer Science,6.5,100.0,71.5
+STU1200,Melissa Brewer,Female,C,History,16.8,68.0,62.8
+STU1305,Kevin Oconnor,Female,A,Science,4.9,83.9,66.6
+STU1108,Evelyn Galvan,Male,B,English,9.7,69.3,62.4
+STU1170,Jamie Walton,Female,B,Science,17.3,93.2,71.1
+STU1105,Marc Moore,Male,A,Mathematics,12.6,78.4,46.8
+STU1177,Michael Wang,Male,B,Science,12.5,87.1,50.7
+STU1192,Debra Christian,Female,C,Science,19.5,84.82219387755103,66.7
+STU1091,Brian Rodriguez,Female,A,History,15.3,67.4,60.4
+STU1095,Anna Henderson,Male,A,English,17.1,77.0,62.3
+STU1130,Elizabeth Kelley,Male,A,Mathematics,13.4,90.4,63.7
+STU1254,Cynthia Moore,Male,B,Computer Science,12.0,88.7,56.2
+STU1185,Dr. Hannah Patterson,Female,B,Computer Science,18.2,89.1,86.7
+STU1002,Angie Henderson,Female,A,History,10.4,100.0,76.5
+STU1268,Cynthia Rowe,Male,A,Mathematics,6.1,83.2,68.64270833333333
+STU1267,Colin Terry,Female,A,Mathematics,5.8,84.1,44.4
+STU1221,Jeremy Dalton,Female,A,History,6.3,81.6,73.3
+STU1073,Lauren Daniels,Female,C,History,7.1,86.3,61.5
+STU1259,Mrs. Kristen Reyes,Male,B,English,15.4,81.0,92.4
+STU1068,James Brown,Male,A,Science,23.9,70.9,77.1
+STU1296,Laura Haney,Female,A,Science,8.7,100.0,85.4
+STU1132,Mary Marshall,Male,B,Mathematics,9.7,76.5,49.8
+STU1138,David Alvarez,Male,A,Science,25.9,76.6,73.5
+STU1055,Michael Lewis,Female,C,Computer Science,11.0,95.6,48.3
+STU1120,Larry Dixon,Female,B,English,8.4,88.4,68.0
+STU1248,Jose Travis,Female,B,History,17.4,83.3,66.0
+STU1063,Donald Wright,Male,A,English,8.9,82.9,90.2
+STU1278,Shannon James,Female,A,History,14.4,100.0,77.2
+STU1226,Kirk Carter,Female,A,Mathematics,11.5,92.1,69.4
+STU1146,Victoria Larson,Female,C,Mathematics,8.4,98.2,46.4
+STU1080,Kelly Donovan,Female,B,Mathematics,7.9,71.5,57.9
+STU1067,Carol Tucker,Female,A,Mathematics,5.9,93.9,73.3
+STU1033,Nathan Maldonado,Female,B,History,13.7,94.9,97.8
+STU1118,Victor Baker,Female,A,Computer Science,13.2,93.0,80.8
+STU1199,Nathan Freeman,Female,B,Computer Science,9.2,95.8,82.5
+STU1096,Aaron Wise,Female,A,Science,9.8,74.9,59.6
+STU1101,Cameron Parker,Female,C,Mathematics,5.5,91.8,66.1
+STU1262,Timothy Romero,Male,C,Mathematics,24.8,90.2,100.0
+STU1035,Jeffrey Chavez,Female,A,History,16.0,87.4,88.7
+STU1249,Kimberly Gutierrez,Female,C,English,2.8,78.1,72.7
+STU1258,Denise Davenport,Female,B,Science,8.1,82.4,51.3
+STU1186,Jonathan Peterson,Female,A,History,16.8,83.1,65.4
+STU1073,Lauren Daniels,Female,C,Mathematics,7.1,84.82219387755103,43.0
+STU1250,Isaiah Avila,Male,C,Mathematics,6.9,100.0,59.6
+STU1283,Shelia Wallace,Male,B,English,8.4,95.9,54.8
+STU1063,Donald Wright,Male,A,Computer Science,8.9,82.9,61.5
+STU1278,Shannon James,Female,A,Science,14.4,100.0,79.6
+STU1304,Maria Parker,Female,A,History,15.8,95.9,66.9
+STU1158,Melissa Gates,Male,A,English,10.4,95.1,85.3
+STU1272,Jonathan Lawrence,Female,B,Computer Science,11.3,94.9,66.1
+STU1215,Anthony Everett,Male,A,English,12.2,82.9,74.2
+STU1071,Whitney Peters,Male,B,Mathematics,1.0,97.8,44.8
+STU1143,Christopher Rubio,Male,A,Mathematics,15.8,76.3,81.1
+STU1172,Joshua Cooke,Female,B,Computer Science,4.1,85.2,54.1
+STU1056,Timothy Duncan,Male,A,Computer Science,12.3,80.5,56.8
+STU1121,Kenneth Scott,Female,A,Science,9.3,81.2,67.9
+STU1168,Joel Williams,Male,B,History,8.6,82.7,55.1
+STU1135,Jose Schultz,Male,B,Computer Science,16.0,72.4,83.8
+STU1104,Richard Henson,Female,B,Mathematics,12.1,100.0,58.5
+STU1122,April Frost,Male,B,Mathematics,14.6,77.9,53.3
+STU1078,Steve Sanchez,Male,B,English,19.6,93.7,87.1
+STU1196,Daniel Salinas,Female,C,History,18.4,83.7,79.0
+STU1267,Colin Terry,Female,A,English,5.8,84.1,66.8
+STU1281,Tammie Bright,Male,B,Mathematics,12.1,91.8,60.1
+STU1207,Cathy Robinson,Female,B,History,9.4,98.1,69.0
+STU1131,Dustin Jordan,Male,C,English,0.0,95.8,56.3
+STU1039,Brittany Farmer,Male,B,History,14.0,84.5,64.0
+STU1318,Stephen Hoffman,Male,B,Science,5.6,90.3,76.2
+STU1169,Daniel Murphy,Female,C,Computer Science,0.8,85.0,48.3
+STU1127,Jason Powell,Female,A,English,8.2,86.6,47.7
+STU1027,Stephanie Ross,Female,A,Mathematics,11.3,86.8,39.3
+STU1039,Brittany Farmer,Male,B,English,14.0,84.5,73.4
+STU1129,Megan Orr,Female,C,Science,7.0,90.8,73.6
+STU1304,Maria Parker,Female,A,Computer Science,15.8,84.82219387755103,68.8
+STU1038,Elizabeth Fowler,Female,B,History,12.0,100.0,65.9
+STU1158,Melissa Gates,Male,A,Science,10.4,95.1,82.8
+STU1264,Yvonne Burns,Female,C,Mathematics,18.9,76.2,90.1
+STU1228,Michael Bradshaw,Female,A,Computer Science,24.7,89.6,68.64270833333333
+STU1301,Heather Fields,Female,C,English,7.9,90.6,80.5
+STU1108,Evelyn Galvan,Male,B,Science,9.7,69.3,58.0
+STU1057,Richard Aguirre,Male,A,English,0.6,91.3,59.7
+STU1107,Sierra Johnson,Female,C,English,10.8,100.0,99.2
+STU1146,Victoria Larson,Female,C,Computer Science,8.4,98.2,61.5
+STU1151,Pamela Boyd,Male,C,Science,12.4,88.1,74.9
+STU1289,Briana Murray,Female,A,Science,10.9,100.0,79.1
+STU1269,Patrick Thornton,Male,A,Mathematics,13.0,77.7,50.1
+STU1194,John Bishop,Male,A,History,10.3,88.7,73.8
+STU1003,Daniel Wagner,Female,A,History,4.0,92.2,80.0
+STU1129,Megan Orr,Female,C,Mathematics,7.0,90.8,28.5
+STU1159,Jamie Smith,Female,C,English,10.4,100.0,81.2
+STU1312,Shannon Ramsey,Male,C,Science,10.3,83.9,68.6
+STU1305,Kevin Oconnor,Female,A,Computer Science,4.9,83.9,49.5
+STU1089,Aimee Montoya,Male,A,Mathematics,16.6,88.1,58.2
+STU1250,Isaiah Avila,Male,C,English,6.9,100.0,49.6
+STU1274,Joyce Bowen,Female,A,Science,16.2,80.1,73.3
+STU1135,Jose Schultz,Male,B,Mathematics,16.0,72.4,66.2
+STU1151,Pamela Boyd,Male,C,Computer Science,12.4,88.1,64.5
+STU1161,Jennifer Adkins,Female,B,Mathematics,17.2,89.8,80.2
+STU1087,Christopher Bass,Female,C,Computer Science,10.2,60.2,26.4
+STU1281,Tammie Bright,Male,B,History,12.1,91.8,95.3
+STU1144,Amber Wright,Male,C,Computer Science,17.5,97.1,88.4
+STU1264,Yvonne Burns,Female,C,History,18.9,76.2,65.4
+STU1316,Lauren Carson,Male,C,Mathematics,8.9,93.0,63.1
+STU1174,Nicole Herring,Female,B,Computer Science,10.8,84.82219387755103,64.0
+STU1095,Anna Henderson,Male,A,History,17.1,77.0,68.64270833333333
+STU1309,Dawn Summers,Male,C,Computer Science,9.3,76.0,67.0
+STU1213,Katherine Salas,Male,A,Mathematics,25.2,100.0,82.3
+STU1246,Krista Gibson,Male,A,English,16.0,82.2,82.3
+STU1245,Donna Landry,Female,A,English,5.4,95.0,78.7
+STU1197,Spencer Haynes,Female,C,Computer Science,9.8,64.6,71.8
+STU1186,Jonathan Peterson,Female,A,Science,16.8,83.1,80.9
+STU1150,David Wright,Female,B,English,12.8,87.4,71.0
+STU1083,Paul Jones,Male,B,Science,11.8,85.5,71.9
+STU1061,Gerald Hensley,Male,A,Computer Science,18.0,86.3,72.7
+STU1097,Deborah Figueroa,Male,A,Science,19.9,74.5,56.3
+STU1070,Jordan Henderson,Female,B,History,8.9,74.6,68.64270833333333
+STU1279,Nathan Malone,Female,C,History,8.1,88.6,66.9
+STU1151,Pamela Boyd,Male,C,Mathematics,12.4,88.1,55.2
+STU1086,Shirley Suarez,Female,A,Computer Science,8.1,79.9,38.7
+STU1043,Anthony Humphrey,Female,B,Computer Science,11.6,90.3,48.7
+STU1203,Joseph Coleman,Female,C,Science,17.0,83.2,74.8
+STU1240,Andrew Avila,Female,A,History,4.5,77.6,53.1
+STU1219,Bailey Duran DDS,Female,A,Mathematics,14.2,82.7,55.2
+STU1023,Tommy Walter,Male,A,Mathematics,10.3,67.5,29.9
+STU1146,Victoria Larson,Female,C,Science,8.4,98.2,77.1
+STU1111,Shannon Walker,Male,C,History,9.9,79.0,68.64270833333333
+STU1009,Ryan Munoz,Female,A,History,10.5,90.1,72.1
+STU1123,Michelle Harmon,Male,A,Science,13.0,78.0,70.4
+STU1289,Briana Murray,Female,A,Computer Science,10.9,100.0,36.4
+STU1180,Alexander Collins,Male,A,English,12.8,90.4,80.2
+STU1052,Crystal Robinson,Female,A,Science,7.9,93.2,68.3
+STU1122,April Frost,Male,B,English,14.6,77.9,73.7
+STU1221,Jeremy Dalton,Female,A,Mathematics,6.3,81.6,75.8
+STU1314,Richard Smith,Female,A,English,22.8,68.7,68.1
+STU1112,Julia Torres,Female,A,Mathematics,7.9,90.6,48.1
+STU1141,David Douglas Jr.,Male,C,English,10.0,74.4,70.3
+STU1260,Katie Suarez,Female,A,History,11.4,100.0,56.8
+STU1200,Melissa Brewer,Female,C,English,16.8,68.0,77.9
+STU1039,Brittany Farmer,Male,B,Mathematics,14.0,84.5,61.7
+STU1064,Jessica Callahan,Male,A,English,8.3,96.3,49.6
+STU1197,Spencer Haynes,Female,C,History,9.8,64.6,55.7
+STU1007,Gina Moore,Female,C,English,19.7,100.0,84.2
+STU1118,Victor Baker,Female,A,Mathematics,13.2,93.0,70.6
+STU1139,Angel Perry,Female,C,History,3.9,84.9,45.2
+STU1236,Andrew Reynolds,Male,C,History,10.9,88.7,68.64270833333333
+STU1006,Abigail Shaffer,Male,A,Mathematics,17.3,100.0,84.5
+STU1252,Tanya Kim,Female,C,Computer Science,8.0,95.2,44.7
+STU1062,Connor West,Female,C,History,16.3,89.5,61.0
+STU1191,Karen Graham,Female,B,History,7.9,94.7,59.4
+STU1245,Donna Landry,Female,A,Mathematics,5.4,95.0,45.4
+STU1110,Richard Rodriguez,Male,A,History,10.1,79.8,58.6
+STU1183,Ashley Barton,Female,A,English,10.0,70.6,69.1
+STU1197,Spencer Haynes,Female,C,Mathematics,9.8,64.6,73.2
+STU1259,Mrs. Kristen Reyes,Male,B,Computer Science,15.4,81.0,59.1
+STU1034,Debra Davidson,Female,B,English,11.9,81.5,67.5
+STU1196,Daniel Salinas,Female,C,English,18.4,83.7,83.9
+STU1154,Brenda Hall,Female,B,Computer Science,11.4,89.1,77.9
+STU1016,Holly Wood,Male,A,Computer Science,17.1,70.7,42.8
+STU1096,Aaron Wise,Female,A,English,9.8,74.9,80.1
+STU1025,Judy Baker,Female,B,Computer Science,19.2,82.0,63.9
+STU1127,Jason Powell,Female,A,Mathematics,8.2,86.6,75.7
+STU1111,Shannon Walker,Male,C,Mathematics,9.9,79.0,57.0
+STU1183,Ashley Barton,Female,A,Mathematics,10.0,70.6,69.8
+STU1290,David Smith,Male,B,History,16.1,81.3,80.4
+STU1027,Stephanie Ross,Female,A,History,11.3,86.8,59.4
+STU1091,Brian Rodriguez,Female,A,Mathematics,15.3,67.4,88.3
+STU1183,Ashley Barton,Female,A,Science,10.0,70.6,90.4
+STU1100,Sandra Aguilar,Male,A,Mathematics,19.0,74.3,71.3
+STU1113,Crystal Johnson,Female,C,Mathematics,9.3,78.8,56.1
+STU1309,Dawn Summers,Male,C,Mathematics,9.3,76.0,85.8
+STU1029,Anthony Rodriguez,Male,B,Mathematics,1.1,69.8,43.0
+STU1258,Denise Davenport,Female,B,Mathematics,8.1,82.4,40.6
+STU1158,Melissa Gates,Male,A,History,10.4,95.1,52.7
+STU1272,Jonathan Lawrence,Female,B,History,11.3,94.9,54.3
+STU1147,Stephanie Salazar,Male,A,Computer Science,24.2,73.7,85.8
+STU1174,Nicole Herring,Female,B,Science,10.8,92.5,74.6
+STU1242,Kevin Walters,Female,B,English,6.4,69.1,75.0
+STU1071,Whitney Peters,Male,B,Science,1.0,97.8,63.6
+STU1208,Dr. William Warren,Male,B,Mathematics,12.9,82.8,76.2
+STU1057,Richard Aguirre,Male,A,Mathematics,0.6,91.3,43.0
+STU1008,Gabrielle Davis,Female,C,English,7.9,75.0,65.7
+STU1299,Amber Obrien,Male,A,English,20.8,92.5,68.64270833333333
+STU1178,Lawrence Adkins,Female,A,History,7.6,87.7,78.1
+STU1025,Judy Baker,Female,B,English,19.2,82.0,65.7
+STU1303,Sara Fuller,Female,A,History,3.2,87.1,69.8
+STU1055,Michael Lewis,Female,C,Mathematics,11.0,95.6,67.5
+STU1227,Michael Warner,Male,A,Computer Science,15.9,92.2,72.7
+STU1264,Yvonne Burns,Female,C,English,18.9,76.2,71.0
+STU1056,Timothy Duncan,Male,A,Science,12.3,80.5,72.2
+STU1298,Keith Jennings,Female,C,English,3.7,75.7,67.2
+STU1285,Elaine Brooks,Male,C,English,11.3,94.5,69.0
+STU1237,David Davis,Male,A,Computer Science,15.1,77.4,97.3
+STU1215,Anthony Everett,Male,A,Computer Science,12.2,82.9,45.4
+STU1034,Debra Davidson,Female,B,Mathematics,11.9,81.5,68.3
+STU1091,Brian Rodriguez,Female,A,Science,15.3,67.4,86.5
+STU1234,Michael Lyons,Male,A,Science,16.3,74.7,50.5
+STU1310,Dr. Paul Morgan,Male,A,English,16.9,69.4,59.6
+STU1030,Rebecca Henderson,Female,A,History,9.6,84.9,73.2
+STU1180,Alexander Collins,Male,A,History,12.8,90.4,63.8
+STU1295,John Young,Female,C,History,7.0,96.3,71.6
+STU1228,Michael Bradshaw,Female,A,History,24.7,89.6,83.8
+STU1249,Kimberly Gutierrez,Female,C,Computer Science,2.8,78.1,68.64270833333333
+STU1138,David Alvarez,Male,A,History,25.9,76.6,70.6
+STU1148,Kathy Rivas,Male,A,History,3.1,68.6,59.4
+STU1047,Shane Henderson,Female,A,History,10.5,96.4,62.8
+STU1109,Sharon Cochran,Male,A,Computer Science,8.9,85.7,65.0
+STU1080,Kelly Donovan,Female,B,Science,7.9,71.5,60.9
+STU1030,Rebecca Henderson,Female,A,Science,9.6,84.9,70.2
+STU1064,Jessica Callahan,Male,A,History,8.3,96.3,66.1
+STU1100,Sandra Aguilar,Male,A,History,19.0,74.3,69.1
+STU1119,Jeffrey Chandler,Female,A,Science,13.4,95.5,57.4
+STU1206,Bryan Herrera,Male,B,Science,6.7,96.2,48.5
+STU1133,Daniel Kennedy,Male,C,English,10.5,86.0,58.2
+STU1102,Rebecca Valencia,Male,A,English,2.4,83.3,56.1
+STU1193,Angelica Keith,Female,C,Science,14.0,86.3,51.8
+STU1075,Sarah Moore,Female,C,Computer Science,16.8,65.7,47.2
+STU1109,Sharon Cochran,Male,A,History,8.9,85.7,65.4
+STU1300,Tanner Mitchell DDS,Male,B,History,5.8,73.7,66.9
+STU1124,Helen Jones,Male,C,Mathematics,22.2,100.0,62.4
+STU1031,James Ferrell,Male,C,Mathematics,18.7,78.4,50.9
+STU1255,Kristen Davis,Female,A,Mathematics,12.8,89.8,84.5
+STU1140,Cheyenne Horton,Female,A,History,11.3,91.9,61.9
+STU1178,Lawrence Adkins,Female,A,Mathematics,7.6,87.7,51.9
+STU1275,Matthew Moore,Male,B,History,5.4,80.6,82.9
+STU1305,Kevin Oconnor,Female,A,English,4.9,83.9,67.9
+STU1038,Elizabeth Fowler,Female,B,Science,12.0,100.0,78.5
+STU1209,Brian Lee,Male,A,History,16.2,73.5,86.3
+STU1308,Kiara Mcintyre,Female,C,Science,3.2,66.4,51.2
+STU1230,Jessica Stephens,Female,A,English,9.1,75.6,67.8
+STU1238,Sara Johnston,Female,B,Mathematics,18.4,71.4,74.6
+STU1032,Tricia Valencia,Male,A,History,16.9,68.1,62.1
+STU1152,Denise Jones,Male,B,History,14.4,94.3,76.5
+STU1206,Bryan Herrera,Male,B,Computer Science,6.7,96.2,57.0
+STU1138,David Alvarez,Male,A,Mathematics,25.9,76.6,90.4
+STU1106,Sharon Cherry,Male,C,Mathematics,10.2,96.7,61.1
+STU1153,Devon Flores,Male,C,Mathematics,19.9,89.2,43.0
+STU1296,Laura Haney,Female,A,Mathematics,8.7,100.0,32.2
+STU1193,Angelica Keith,Female,C,Mathematics,14.0,86.3,73.8
+STU1089,Aimee Montoya,Male,A,History,16.6,88.1,75.1
+STU1263,Diane Evans,Female,B,Mathematics,6.5,100.0,68.64270833333333
+STU1222,Elizabeth Oliver DDS,Male,B,Computer Science,5.3,90.1,43.6
+STU1017,Derek Zuniga,Female,B,English,12.8,90.8,79.6
+STU1285,Elaine Brooks,Male,C,Computer Science,11.3,94.5,52.0
+STU1318,Stephen Hoffman,Male,B,English,5.6,90.3,61.3
+STU1229,Lori Guerrero,Female,C,Mathematics,14.6,91.1,49.5
+STU1244,Shannon Rivera,Male,C,English,12.0,78.7,63.1
+STU1155,Michelle Brown,Male,A,Science,12.6,92.2,81.5
+STU1162,Lindsey Walker,Female,C,History,1.0,84.82219387755103,51.5
+STU1298,Keith Jennings,Female,C,History,3.7,75.7,53.4
+STU1136,Robert Potter,Female,C,Computer Science,6.3,93.8,58.6
+STU1160,Paul Castaneda,Male,C,Mathematics,14.7,78.5,40.1
+STU1207,Cathy Robinson,Female,B,Science,9.4,98.1,64.2
+STU1081,Mike Allen,Female,B,Computer Science,7.5,90.9,73.4
+STU1103,Christine Wright,Male,C,Computer Science,16.7,76.7,92.6
+STU1265,Joshua Reed,Female,A,History,0.0,85.4,80.7
+STU1047,Shane Henderson,Female,A,English,10.5,96.4,81.0
+STU1068,James Brown,Male,A,English,23.9,70.9,76.5
+STU1059,John Daniel,Male,C,Science,12.2,84.4,55.5
+STU1040,Paula Moreno,Male,A,Mathematics,17.6,69.4,79.8
+STU1075,Sarah Moore,Female,C,Mathematics,16.8,65.7,68.4
+STU1273,Shelly Alexander,Female,C,Mathematics,14.6,91.2,73.9
+STU1019,Carla Gray,Male,A,Computer Science,10.7,77.0,58.0
+STU1210,Christopher Smith,Female,C,Science,7.5,83.9,61.4
+STU1137,Courtney Gonzalez,Female,A,Science,13.3,75.5,61.7
+STU1204,Erin Warner,Female,A,Science,3.8,91.5,58.0
+STU1129,Megan Orr,Female,C,English,7.0,90.8,83.0
+STU1279,Nathan Malone,Female,C,Science,8.1,88.6,66.9
+STU1021,Patty Perez,Male,A,Computer Science,16.4,76.2,85.5
+STU1067,Carol Tucker,Female,A,Science,5.9,93.9,67.4
+STU1035,Jeffrey Chavez,Female,A,Computer Science,16.0,87.4,45.7
+STU1124,Helen Jones,Male,C,English,22.2,100.0,82.2
+STU1110,Richard Rodriguez,Male,A,Computer Science,10.1,79.8,43.6
+STU1218,Justin Torres,Female,C,English,13.1,85.7,78.2
+STU1126,Michelle Evans,Female,A,Mathematics,16.7,76.6,91.3
+STU1178,Lawrence Adkins,Female,A,Science,7.6,87.7,67.6
+STU1319,Connie Brown,Male,C,Computer Science,12.5,72.5,71.5
+STU1023,Tommy Walter,Male,A,History,10.3,67.5,72.3
+STU1031,James Ferrell,Male,C,History,18.7,78.4,68.64270833333333
+STU1275,Matthew Moore,Male,B,Computer Science,5.4,80.6,77.0
+STU1026,Justin Baker,Male,B,Computer Science,16.4,86.0,62.0
+STU1097,Deborah Figueroa,Male,A,Mathematics,19.9,74.5,74.5
+STU1177,Michael Wang,Male,B,English,12.5,87.1,75.2
+STU1010,Monica Herrera,Male,B,English,13.2,83.4,51.3
+STU1072,Brittney Phillips,Male,A,Mathematics,16.3,82.4,75.4
+STU1051,Danny Morgan,Female,B,Computer Science,9.6,86.2,66.2
+STU1220,Courtney Mills,Female,A,Mathematics,13.3,94.5,71.6
+STU1222,Elizabeth Oliver DDS,Male,B,History,5.3,90.1,74.7
+STU1065,Amber Kidd,Female,B,Computer Science,14.9,84.2,52.2
+STU1121,Kenneth Scott,Female,A,English,9.3,81.2,77.0
+STU1193,Angelica Keith,Female,C,History,14.0,86.3,72.2
+STU1059,John Daniel,Male,C,English,12.2,84.4,69.9
+STU1171,Darlene Miller,Male,A,Computer Science,7.8,70.1,27.1
+STU1147,Stephanie Salazar,Male,A,Science,24.2,73.7,82.5
+STU1150,David Wright,Female,B,Computer Science,12.8,87.4,83.7
+STU1128,Cameron Fisher,Male,A,Science,9.2,81.4,54.2
+STU1202,Elizabeth Perkins,Male,B,Science,18.9,72.7,95.6
+STU1268,Cynthia Rowe,Male,A,Science,6.1,83.2,66.4
+STU1227,Michael Warner,Male,A,Mathematics,15.9,92.2,46.2
+STU1115,Diana May,Female,C,Computer Science,15.4,83.3,58.3
+STU1192,Debra Christian,Female,C,Computer Science,19.5,80.2,68.9
+STU1004,Cristian Santos,Male,A,English,5.2,80.3,45.8
+STU1098,Jessica Smith,Male,B,Mathematics,10.1,65.7,28.2
+STU1156,Joshua Perry,Female,C,Computer Science,9.0,90.0,50.6
+STU1168,Joel Williams,Male,B,English,8.6,82.7,68.9
+STU1094,John Whitehead,Female,A,History,23.9,82.0,60.2
+STU1056,Timothy Duncan,Male,A,English,12.3,80.5,64.2
+STU1121,Kenneth Scott,Female,A,History,9.3,81.2,65.5
+STU1306,Edward Burgess,Female,B,English,18.2,94.3,75.1
+STU1188,Madison Poole,Female,C,History,9.6,81.4,49.9
+STU1184,Lindsay Martinez,Male,A,History,14.5,86.8,63.5
+STU1308,Kiara Mcintyre,Female,C,English,3.2,66.4,75.0
+STU1265,Joshua Reed,Female,A,Science,0.0,85.4,40.2
+STU1314,Richard Smith,Female,A,History,22.8,68.7,60.2
+STU1057,Richard Aguirre,Male,A,Computer Science,0.6,91.3,45.6
+STU1128,Cameron Fisher,Male,A,Computer Science,9.2,81.4,68.64270833333333
+STU1315,Jordan Chambers,Female,A,Science,15.4,79.3,80.2
+STU1297,William Barrett,Male,B,Science,7.3,84.0,63.1
+STU1250,Isaiah Avila,Male,C,History,6.9,100.0,72.9
+STU1093,Christina Walters,Female,A,English,12.0,92.9,82.0
+STU1013,Michele Williams,Male,C,Science,19.8,61.3,81.4
+STU1090,Matthew Mcmillan,Male,B,Science,17.3,68.2,65.5
+STU1132,Mary Marshall,Male,B,Science,9.7,76.5,72.9
+STU1211,Denise Mccann,Female,A,English,0.4,91.3,55.3
+STU1318,Stephen Hoffman,Male,B,Computer Science,5.6,90.3,45.1
+STU1233,Laura Roberts,Male,C,Mathematics,9.1,89.9,52.6
+STU1028,Zachary Hicks,Female,B,History,13.0,91.1,61.7
+STU1086,Shirley Suarez,Female,A,Mathematics,8.1,79.9,48.5
+STU1138,David Alvarez,Male,A,English,25.9,76.6,84.8
+STU1214,Julie Alexander,Female,C,History,11.0,94.0,73.9
+STU1231,Susan Serrano,Male,B,English,11.3,88.2,59.7
+STU1249,Kimberly Gutierrez,Female,C,Science,2.8,84.82219387755103,38.0
+STU1154,Brenda Hall,Female,B,History,11.4,89.1,68.7
+STU1143,Christopher Rubio,Male,A,Science,15.8,76.3,72.8
+STU1036,Sherri Baker,Male,C,Computer Science,10.6,86.8,43.4
+STU1021,Patty Perez,Male,A,English,16.4,76.2,68.64270833333333
+STU1300,Tanner Mitchell DDS,Male,B,English,5.8,73.7,38.6
+STU1240,Andrew Avila,Female,A,Mathematics,4.5,84.82219387755103,56.1
+STU1106,Sharon Cherry,Male,C,English,10.2,96.7,82.7
+STU1136,Robert Potter,Female,C,English,6.3,93.8,68.9
+STU1017,Derek Zuniga,Female,B,Computer Science,12.8,90.8,77.9
+STU1094,John Whitehead,Female,A,English,23.9,82.0,83.2
+STU1124,Helen Jones,Male,C,History,22.2,100.0,75.9
+STU1276,Wayne Morgan,Female,B,Computer Science,10.2,87.8,54.2
+STU1266,Kimberly Gibson,Female,A,Mathematics,1.6,82.3,38.8
+STU1276,Wayne Morgan,Female,B,Science,10.2,87.8,68.64270833333333
+STU1084,Zachary Ferrell,Male,B,Mathematics,6.7,97.2,54.7
+STU1166,Alyssa Long,Male,A,Mathematics,10.7,89.2,62.1
+STU1028,Zachary Hicks,Female,B,Mathematics,13.0,91.1,90.7
+STU1092,Denise Jacobs,Female,C,English,7.6,76.3,78.3
+STU1182,Angela Vaughn,Female,C,Science,7.6,97.1,84.5
+STU1021,Patty Perez,Male,A,Mathematics,16.4,76.2,87.0
+STU1252,Tanya Kim,Female,C,Mathematics,8.0,95.2,53.4
+STU1289,Briana Murray,Female,A,English,10.9,100.0,68.64270833333333
+STU1213,Katherine Salas,Male,A,English,25.2,100.0,85.8
+STU1188,Madison Poole,Female,C,English,9.6,81.4,53.3
+STU1309,Dawn Summers,Male,C,English,9.3,76.0,83.3
+STU1122,April Frost,Male,B,History,14.6,77.9,72.2
+STU1254,Cynthia Moore,Male,B,Science,12.0,88.7,68.0
+STU1247,Frank Cordova,Female,B,Science,11.2,84.82219387755103,84.6
+STU1209,Brian Lee,Male,A,Mathematics,16.2,73.5,75.9
+STU1103,Christine Wright,Male,C,History,16.7,76.7,66.9
+STU1242,Kevin Walters,Female,B,History,6.4,69.1,71.4
+STU1009,Ryan Munoz,Female,A,Computer Science,10.5,90.1,72.4
+STU1262,Timothy Romero,Male,C,English,24.8,90.2,76.7
+STU1010,Monica Herrera,Male,B,History,13.2,83.4,100.0
+STU1246,Krista Gibson,Male,A,Science,16.0,82.2,56.9
+STU1307,Carlos Ryan,Male,A,Science,1.2,93.7,44.3
+STU1163,Jeffrey Johnson,Female,A,History,13.8,76.7,48.8
+STU1127,Jason Powell,Female,A,Computer Science,8.2,86.6,77.1
+STU1210,Christopher Smith,Female,C,Mathematics,7.5,83.9,58.6
+STU1319,Connie Brown,Male,C,English,12.5,72.5,75.4
+STU1292,Jeremy Reed,Female,B,History,13.2,74.7,76.2
+STU1191,Karen Graham,Female,B,Science,7.9,94.7,64.4
+STU1005,Connie Lawrence,Male,A,Mathematics,14.7,90.3,84.1
+STU1015,Brian Ramirez,Male,C,English,17.8,87.0,78.9
+STU1049,Eric Carney,Male,A,History,10.4,82.7,68.64270833333333
+STU1301,Heather Fields,Female,C,Science,7.9,90.6,89.6
+STU1288,Lisa Allen,Male,C,Science,10.2,89.0,61.6
+STU1193,Angelica Keith,Female,C,Computer Science,14.0,86.3,68.9
+STU1054,Shannon Jones,Female,B,English,4.8,97.9,52.9
+STU1203,Joseph Coleman,Female,C,Mathematics,17.0,83.2,56.6
+STU1048,Joshua Blair,Female,A,Mathematics,22.3,71.8,100.0
+STU1181,Tina Sanders,Male,B,Mathematics,14.8,85.5,31.9
+STU1062,Connor West,Female,C,Mathematics,16.3,89.5,80.8
+STU1196,Daniel Salinas,Female,C,Computer Science,18.4,83.7,76.3
+STU1048,Joshua Blair,Female,A,Science,22.3,71.8,68.64270833333333
+STU1078,Steve Sanchez,Male,B,Computer Science,19.6,93.7,94.7
+STU1221,Jeremy Dalton,Female,A,English,6.3,81.6,76.2
+STU1280,Amanda Jones,Female,A,Science,11.6,88.9,77.8
+STU1301,Heather Fields,Female,C,Mathematics,7.9,90.6,47.4
+STU1292,Jeremy Reed,Female,B,Computer Science,13.2,74.7,66.4
+STU1309,Dawn Summers,Male,C,Science,9.3,76.0,66.3
+STU1055,Michael Lewis,Female,C,History,11.0,95.6,78.1
+STU1291,Stephanie Byrd,Male,A,History,7.3,87.0,56.0
+STU1117,Ashley Waller,Male,B,Mathematics,11.6,73.3,65.6
+STU1152,Denise Jones,Male,B,Computer Science,14.4,94.3,72.5
+STU1054,Shannon Jones,Female,B,History,4.8,97.9,62.5
+STU1075,Sarah Moore,Female,C,History,16.8,65.7,61.0
+STU1061,Gerald Hensley,Male,A,Science,18.0,86.3,74.0
+STU1012,Lisa Hensley,Female,C,English,12.6,88.8,78.8
+STU1052,Crystal Robinson,Female,A,Mathematics,7.9,93.2,55.6
+STU1278,Shannon James,Female,A,English,14.4,100.0,63.2
+STU1100,Sandra Aguilar,Male,A,English,19.0,74.3,44.8
+STU1212,Melissa Martinez,Female,C,History,12.9,72.7,67.5
+STU1163,Jeffrey Johnson,Female,A,Computer Science,13.8,76.7,55.5
+STU1297,William Barrett,Male,B,English,7.3,84.0,68.64270833333333
+STU1050,Jessica Holmes,Female,C,English,9.8,95.6,68.3
+STU1142,Patricia Rodriguez,Male,A,Computer Science,9.0,50.2,59.2
+STU1277,Marie Christian,Female,C,Computer Science,11.7,77.0,78.6
+STU1042,Sherry Decker,Male,C,Computer Science,11.4,90.0,52.9
+STU1175,Alex Hernandez,Male,C,Mathematics,16.1,71.5,48.4
+STU1264,Yvonne Burns,Female,C,Science,18.9,76.2,66.8
+STU1274,Joyce Bowen,Female,A,History,16.2,80.1,66.0
+STU1252,Tanya Kim,Female,C,History,8.0,95.2,76.5
+STU1065,Amber Kidd,Female,B,Mathematics,14.9,84.2,33.7
+STU1013,Michele Williams,Male,C,History,19.8,61.3,63.0
+STU1179,Robert Oconnell,Male,A,Mathematics,13.4,81.0,46.4
+STU1262,Timothy Romero,Male,C,History,24.8,90.2,75.9
+STU1079,Lisa Barnes,Male,A,Science,0.0,87.8,67.4
+STU1227,Michael Warner,Male,A,History,15.9,92.2,75.5
+STU1170,Jamie Walton,Female,B,Computer Science,17.3,93.2,77.5
+STU1310,Dr. Paul Morgan,Male,A,History,16.9,69.4,69.2
+STU1072,Brittney Phillips,Male,A,History,16.3,82.4,66.0
+STU1025,Judy Baker,Female,B,History,19.2,82.0,83.5
+STU1152,Denise Jones,Male,B,Mathematics,14.4,94.3,56.5
+STU1088,Lisa Archer,Female,B,Mathematics,13.1,94.2,74.0
+STU1248,Jose Travis,Female,B,Computer Science,17.4,83.3,80.0
+STU1208,Dr. William Warren,Male,B,History,12.9,82.8,65.3
+STU1279,Nathan Malone,Female,C,English,8.1,88.6,87.7
+STU1112,Julia Torres,Female,A,History,7.9,90.6,70.0
+STU1140,Cheyenne Horton,Female,A,English,11.3,91.9,83.8
+STU1048,Joshua Blair,Female,A,English,22.3,71.8,83.2
+STU1219,Bailey Duran DDS,Female,A,Computer Science,14.2,82.7,52.9
+STU1165,John Anderson,Female,B,Computer Science,16.7,89.9,65.9
+STU1293,Margaret Coleman,Male,C,English,13.3,79.7,75.7
+STU1071,Whitney Peters,Male,B,Computer Science,1.0,97.8,70.3
+STU1073,Lauren Daniels,Female,C,Computer Science,7.1,86.3,61.5
+STU1282,Jessica Garcia,Male,B,Mathematics,8.5,79.2,67.6
+STU1158,Melissa Gates,Male,A,Computer Science,10.4,95.1,69.9
+STU1206,Bryan Herrera,Male,B,Mathematics,6.7,96.2,38.2
+STU1241,Matthew Moon,Female,A,History,10.7,84.9,83.2
+STU1229,Lori Guerrero,Female,C,English,14.6,91.1,83.4
+STU1250,Isaiah Avila,Male,C,Computer Science,6.9,84.82219387755103,80.4
+STU1107,Sierra Johnson,Female,C,Science,10.8,100.0,54.6
+STU1201,Ricky Davis II,Male,C,English,16.9,80.9,83.4
+STU1268,Cynthia Rowe,Male,A,English,6.1,83.2,67.2
+STU1265,Joshua Reed,Female,A,Mathematics,0.0,85.4,68.64270833333333
+STU1063,Donald Wright,Male,A,History,8.9,82.9,54.8
+STU1247,Frank Cordova,Female,B,English,11.2,84.7,54.2
+STU1194,John Bishop,Male,A,English,10.3,88.7,63.4
+STU1011,Jamie Arnold,Female,A,Science,22.2,93.1,69.0
+STU1071,Whitney Peters,Male,B,English,1.0,97.8,61.5
+STU1102,Rebecca Valencia,Male,A,Mathematics,2.4,83.3,54.0
+STU1240,Andrew Avila,Female,A,English,4.5,77.6,60.1
+STU1274,Joyce Bowen,Female,A,English,16.2,80.1,57.2
+STU1002,Angie Henderson,Female,A,Mathematics,10.4,100.0,32.4
+STU1283,Shelia Wallace,Male,B,Computer Science,8.4,95.9,64.8
+STU1036,Sherri Baker,Male,C,English,10.6,86.8,75.8
+STU1287,Carolyn Miller,Female,A,History,6.7,98.2,47.1
+STU1125,Erin Edwards,Male,C,English,20.1,94.4,85.2
+STU1014,Dylan Miller,Male,B,History,12.8,81.5,76.9
+STU1228,Michael Bradshaw,Female,A,Mathematics,24.7,89.6,87.3
+STU1189,Jessica Gross,Male,A,Science,14.0,86.7,71.7
+STU1027,Stephanie Ross,Female,A,English,11.3,86.8,70.4
+STU1173,Matthew Harrington,Male,A,Mathematics,12.1,85.9,79.5
+STU1181,Tina Sanders,Male,B,English,14.8,85.5,71.1
+STU1235,Kathryn Snyder,Female,C,Mathematics,0.4,84.5,55.0
+STU1270,Jasmin Alvarado,Female,A,English,13.4,87.0,79.9
+STU1140,Cheyenne Horton,Female,A,Mathematics,11.3,91.9,40.3
+STU1143,Christopher Rubio,Male,A,English,15.8,76.3,78.5
+STU1259,Mrs. Kristen Reyes,Male,B,History,15.4,81.0,71.5
+STU1214,Julie Alexander,Female,C,English,11.0,94.0,71.3
+STU1025,Judy Baker,Female,B,Mathematics,19.2,82.0,57.3
+STU1173,Matthew Harrington,Male,A,Computer Science,12.1,85.9,53.4
+STU1175,Alex Hernandez,Male,C,History,16.1,71.5,71.9
+STU1214,Julie Alexander,Female,C,Mathematics,11.0,94.0,64.6
+STU1051,Danny Morgan,Female,B,Science,9.6,86.2,53.5
+STU1167,Alyssa Day,Male,A,Computer Science,18.5,89.0,93.2
+STU1301,Heather Fields,Female,C,History,7.9,90.6,57.3
+STU1018,Lisa Jackson,Male,A,Science,6.9,69.8,56.0
+STU1268,Cynthia Rowe,Male,A,History,6.1,83.2,68.6
+STU1003,Daniel Wagner,Female,A,Science,4.0,92.2,71.5
+STU1298,Keith Jennings,Female,C,Mathematics,3.7,75.7,56.6
+STU1214,Julie Alexander,Female,C,Science,11.0,94.0,87.8
+STU1031,James Ferrell,Male,C,English,18.7,78.4,71.4
+STU1176,Michael Elliott,Female,B,History,16.5,100.0,62.0
+STU1198,Adam Vaughan,Female,B,Mathematics,9.9,92.3,35.4
+STU1194,John Bishop,Male,A,Science,10.3,88.7,81.7
+STU1131,Dustin Jordan,Male,C,History,0.0,95.8,62.3
+STU1076,Angela Lopez,Female,C,English,7.1,78.5,73.2
+STU1297,William Barrett,Male,B,Mathematics,7.3,84.0,70.4
+STU1288,Lisa Allen,Male,C,English,10.2,89.0,65.2
+STU1018,Lisa Jackson,Male,A,Mathematics,6.9,69.8,69.6
+STU1134,Rebecca Jackson,Female,C,Computer Science,4.4,67.5,38.8
+STU1085,Daniel Baker,Male,C,Computer Science,8.7,78.2,82.4
+STU1020,Margaret Hawkins DDS,Female,B,English,19.4,98.4,81.5
+STU1215,Anthony Everett,Male,A,History,12.2,82.9,80.5
+STU1267,Colin Terry,Female,A,Science,5.8,84.1,40.6
+STU1091,Brian Rodriguez,Female,A,English,15.3,67.4,79.1
+STU1202,Elizabeth Perkins,Male,B,English,18.9,72.7,88.8
+STU1122,April Frost,Male,B,Computer Science,14.6,77.9,74.9
+STU1182,Angela Vaughn,Female,C,History,7.6,97.1,68.6
+STU1230,Jessica Stephens,Female,A,Science,9.1,75.6,48.3
+STU1226,Kirk Carter,Female,A,History,11.5,92.1,75.2
+STU1096,Aaron Wise,Female,A,Computer Science,9.8,74.9,42.3
+STU1008,Gabrielle Davis,Female,C,History,7.9,75.0,54.1
+STU1084,Zachary Ferrell,Male,B,English,6.7,97.2,80.2
+STU1118,Victor Baker,Female,A,History,13.2,93.0,68.64270833333333
+STU1007,Gina Moore,Female,C,History,19.7,100.0,74.0
+STU1227,Michael Warner,Male,A,Science,15.9,92.2,65.1
+STU1117,Ashley Waller,Male,B,History,11.6,73.3,46.7
+STU1161,Jennifer Adkins,Female,B,Computer Science,17.2,89.8,85.6
+STU1090,Matthew Mcmillan,Male,B,History,17.3,68.2,60.9
+STU1163,Jeffrey Johnson,Female,A,English,13.8,76.7,75.9
+STU1276,Wayne Morgan,Female,B,Mathematics,10.2,87.8,71.7
+STU1032,Tricia Valencia,Male,A,Mathematics,16.9,68.1,74.6
+STU1273,Shelly Alexander,Female,C,English,14.6,91.2,68.64270833333333
+STU1233,Laura Roberts,Male,C,Computer Science,9.1,89.9,40.5
+STU1220,Courtney Mills,Female,A,English,13.3,94.5,78.4
+STU1094,John Whitehead,Female,A,Computer Science,23.9,82.0,81.2
+STU1019,Carla Gray,Male,A,Science,10.7,77.0,54.1
+STU1241,Matthew Moon,Female,A,Computer Science,10.7,84.9,59.0
+STU1149,Stephanie Manning,Male,B,Computer Science,6.8,89.6,42.8
+STU1157,Jason Stein,Female,C,History,14.9,93.6,79.2
+STU1224,Matthew Moore,Male,B,English,12.9,87.7,81.6
+STU1045,Philip Cannon,Female,C,Science,14.4,94.3,63.7
+STU1090,Matthew Mcmillan,Male,B,Mathematics,17.3,68.2,95.7
+STU1175,Alex Hernandez,Male,C,Science,16.1,71.5,66.3
+STU1307,Carlos Ryan,Male,A,History,1.2,84.82219387755103,64.7
+STU1076,Angela Lopez,Female,C,Science,7.1,78.5,38.1
+STU1163,Jeffrey Johnson,Female,A,Mathematics,13.8,76.7,82.3
+STU1263,Diane Evans,Female,B,Science,6.5,100.0,82.9
+STU1211,Denise Mccann,Female,A,Mathematics,0.4,91.3,50.2
+STU1129,Megan Orr,Female,C,History,7.0,90.8,52.2
+STU1064,Jessica Callahan,Male,A,Science,8.3,96.3,68.64270833333333
+STU1130,Elizabeth Kelley,Male,A,Science,13.4,90.4,85.5
+STU1314,Richard Smith,Female,A,Mathematics,22.8,68.7,58.1
+STU1189,Jessica Gross,Male,A,History,14.0,86.7,71.8
+STU1088,Lisa Archer,Female,B,English,13.1,94.2,58.0
+STU1116,William Herrera,Female,A,English,14.0,81.3,62.5
+STU1150,David Wright,Female,B,Mathematics,12.8,87.4,51.1
+STU1259,Mrs. Kristen Reyes,Male,B,Science,15.4,81.0,83.7
+STU1202,Elizabeth Perkins,Male,B,Mathematics,18.9,72.7,67.0
+STU1174,Nicole Herring,Female,B,History,10.8,92.5,51.2
+STU1142,Patricia Rodriguez,Male,A,History,9.0,50.2,60.2
+STU1074,Amy Silva,Female,B,Science,12.1,89.1,90.7
+STU1079,Lisa Barnes,Male,A,English,0.0,87.8,72.8
+STU1263,Diane Evans,Female,B,History,6.5,100.0,58.0
+STU1237,David Davis,Male,A,History,15.1,77.4,52.7
+STU1037,Cassandra Gaines,Male,B,History,3.7,81.7,68.4
+STU1184,Lindsay Martinez,Male,A,Science,14.5,86.8,84.2
+STU1290,David Smith,Male,B,Mathematics,16.1,81.3,46.8
+STU1295,John Young,Female,C,Mathematics,7.0,96.3,50.0
+STU1286,Joseph Knight,Male,A,Science,14.5,83.0,72.0
+STU1239,Yvonne Chambers,Male,C,Computer Science,7.9,81.8,8.6
+STU1024,Matthew Foster,Male,B,English,3.3,100.0,68.6
+STU1001,Noah Rhodes,Female,B,Computer Science,13.6,90.5,85.1
+STU1274,Joyce Bowen,Female,A,Mathematics,16.2,80.1,68.64270833333333
+STU1032,Tricia Valencia,Male,A,Computer Science,16.9,68.1,94.5
+STU1160,Paul Castaneda,Male,C,Computer Science,14.7,78.5,38.0
+STU1225,Benjamin Smith,Male,B,Mathematics,12.5,82.7,35.6
+STU1046,John Pierce,Male,B,Science,15.7,67.4,74.3
+STU1074,Amy Silva,Female,B,History,12.1,89.1,77.6
+STU1114,Garrett Lin,Female,A,Science,0.0,80.0,45.5
+STU1288,Lisa Allen,Male,C,Mathematics,10.2,89.0,75.3
+STU1145,Joyce Solis,Male,A,Science,15.9,88.4,98.0
+STU1054,Shannon Jones,Female,B,Science,4.8,97.9,64.7
+STU1270,Jasmin Alvarado,Female,A,History,13.4,87.0,54.3
+STU1047,Shane Henderson,Female,A,Computer Science,10.5,96.4,43.2
+STU1186,Jonathan Peterson,Female,A,Computer Science,16.8,83.1,81.3
+STU1241,Matthew Moon,Female,A,English,10.7,84.9,78.3
+STU1015,Brian Ramirez,Male,C,Science,17.8,87.0,65.0
+STU1044,Angelica Tucker,Male,B,History,6.5,74.1,73.1
+STU1132,Mary Marshall,Male,B,English,9.7,76.5,82.3
+STU1128,Cameron Fisher,Male,A,English,9.2,81.4,63.8
+STU1196,Daniel Salinas,Female,C,Science,18.4,83.7,83.5
+STU1261,Desiree Tyler,Female,A,English,12.8,84.8,70.9
+STU1092,Denise Jacobs,Female,C,Mathematics,7.6,76.3,68.64270833333333
+STU1062,Connor West,Female,C,Science,16.3,89.5,63.9
+STU1208,Dr. William Warren,Male,B,English,12.9,82.8,64.6
+STU1243,Brandon Bailey MD,Male,C,Mathematics,11.3,90.6,68.4
+STU1082,Michael Evans,Male,B,History,11.1,92.1,72.2
+STU1205,David Martinez,Male,A,Computer Science,13.4,94.9,68.64270833333333
+STU1235,Kathryn Snyder,Female,C,History,0.4,84.5,68.5
+STU1056,Timothy Duncan,Male,A,Mathematics,12.3,80.5,47.7
+STU1099,Stephen Mckee,Male,A,Computer Science,8.7,72.9,58.6
+STU1065,Amber Kidd,Female,B,History,14.9,84.2,83.8
+STU1000,Allison Hill,Male,B,Mathematics,19.6,68.7,87.1
+STU1114,Garrett Lin,Female,A,English,0.0,80.0,49.1
+STU1186,Jonathan Peterson,Female,A,English,16.8,83.1,78.6
+STU1121,Kenneth Scott,Female,A,Computer Science,9.3,81.2,44.6
+STU1148,Kathy Rivas,Male,A,Science,3.1,68.6,56.3
+STU1237,David Davis,Male,A,Mathematics,15.1,77.4,64.6
+STU1067,Carol Tucker,Female,A,Computer Science,5.9,93.9,64.0
+STU1241,Matthew Moon,Female,A,Science,10.7,84.9,66.8
+STU1098,Jessica Smith,Male,B,History,10.1,65.7,62.1
+STU1022,Ethan Adams,Male,C,English,9.8,90.7,60.5
+STU1156,Joshua Perry,Female,C,Science,9.0,90.0,70.4
+STU1224,Matthew Moore,Male,B,Mathematics,12.9,87.7,56.4
+STU1185,Dr. Hannah Patterson,Female,B,English,18.2,89.1,69.9
+STU1011,Jamie Arnold,Female,A,Mathematics,22.2,93.1,82.9
+STU1070,Jordan Henderson,Female,B,Mathematics,8.9,74.6,41.6
+STU1188,Madison Poole,Female,C,Mathematics,9.6,81.4,46.5
+STU1154,Brenda Hall,Female,B,Science,11.4,89.1,68.64270833333333
+STU1007,Gina Moore,Female,C,Computer Science,19.7,100.0,70.0
+STU1104,Richard Henson,Female,B,English,12.1,100.0,76.8
+STU1257,Kathleen Moran,Female,B,History,12.7,79.3,58.0
+STU1293,Margaret Coleman,Male,C,Computer Science,13.3,79.7,61.8
+STU1060,Victoria Garcia,Male,C,Computer Science,14.6,93.2,84.1
+STU1043,Anthony Humphrey,Female,B,Mathematics,11.6,90.3,63.9
+STU1107,Sierra Johnson,Female,C,History,10.8,100.0,74.0
+STU1281,Tammie Bright,Male,B,English,12.1,91.8,68.64270833333333
+STU1252,Tanya Kim,Female,C,Science,8.0,95.2,74.7
+STU1222,Elizabeth Oliver DDS,Male,B,English,5.3,90.1,72.6
+STU1318,Stephen Hoffman,Male,B,Mathematics,5.6,90.3,35.1
+STU1290,David Smith,Male,B,English,16.1,81.3,77.7
+STU1053,Mark Perez,Female,C,History,9.2,91.2,66.1
+STU1212,Melissa Martinez,Female,C,English,12.9,72.7,68.7
+STU1030,Rebecca Henderson,Female,A,English,9.6,84.9,67.7
+STU1015,Brian Ramirez,Male,C,Computer Science,17.8,87.0,69.1
+STU1253,Barbara Dudley,Male,B,Mathematics,11.2,74.1,41.1
+STU1284,Stephanie Williams,Female,B,Mathematics,12.5,86.1,74.0
+STU1168,Joel Williams,Male,B,Computer Science,8.6,82.7,61.8
+STU1077,Megan Young,Male,A,Computer Science,12.4,95.4,82.7
+STU1069,William Baker,Female,C,Mathematics,10.4,90.0,62.4
+STU1034,Debra Davidson,Female,B,Computer Science,11.9,81.5,83.4
+STU1302,Megan Le,Female,C,English,18.6,80.0,78.3
+STU1278,Shannon James,Female,A,Computer Science,14.4,100.0,93.6
+STU1004,Cristian Santos,Male,A,Computer Science,5.2,80.3,53.5
+STU1032,Tricia Valencia,Male,A,Science,16.9,84.82219387755103,60.3
+STU1277,Marie Christian,Female,C,English,11.7,77.0,66.8
+STU1138,David Alvarez,Male,A,Computer Science,25.9,76.6,84.3
+STU1023,Tommy Walter,Male,A,Computer Science,10.3,67.5,68.4
+STU1216,Rodney Morales,Male,B,English,20.9,77.9,68.64270833333333
+STU1052,Crystal Robinson,Female,A,English,7.9,93.2,96.2
+STU1114,Garrett Lin,Female,A,Mathematics,0.0,80.0,61.4
+STU1271,Veronica Simpson,Female,A,Science,10.7,74.4,84.0
+STU1238,Sara Johnston,Female,B,English,18.4,71.4,64.4
+STU1016,Holly Wood,Male,A,Science,17.1,70.7,86.7
+STU1269,Patrick Thornton,Male,A,English,13.0,77.7,83.3
+STU1147,Stephanie Salazar,Male,A,History,24.2,84.82219387755103,89.5
+STU1288,Lisa Allen,Male,C,Computer Science,10.2,89.0,47.8
+STU1249,Kimberly Gutierrez,Female,C,Mathematics,2.8,78.1,49.8
+STU1311,Victor Taylor,Male,A,History,11.8,100.0,75.3
+STU1082,Michael Evans,Male,B,Mathematics,11.1,92.1,94.8
+STU1022,Ethan Adams,Male,C,History,9.8,90.7,53.5
+STU1275,Matthew Moore,Male,B,Science,5.4,80.6,60.5
+STU1087,Christopher Bass,Female,C,Mathematics,10.2,60.2,38.0
+STU1016,Holly Wood,Male,A,History,17.1,70.7,72.9
+STU1018,Lisa Jackson,Male,A,English,6.9,69.8,66.3
+STU1060,Victoria Garcia,Male,C,Science,14.6,93.2,68.64270833333333
+STU1003,Daniel Wagner,Female,A,Computer Science,4.0,92.2,48.4
+STU1037,Cassandra Gaines,Male,B,Mathematics,3.7,81.7,23.6
+STU1045,Philip Cannon,Female,C,English,14.4,94.3,78.0
+STU1246,Krista Gibson,Male,A,History,16.0,82.2,77.7
+STU1066,Tracy House,Male,C,History,9.3,80.3,77.6
+STU1251,Olivia Harris,Male,A,Mathematics,14.6,80.0,78.1
+STU1101,Cameron Parker,Female,C,History,5.5,91.8,72.8
+STU1062,Connor West,Female,C,Computer Science,16.3,89.5,56.9
+STU1052,Crystal Robinson,Female,A,History,7.9,93.2,66.7
+STU1158,Melissa Gates,Male,A,Mathematics,10.4,95.1,68.64270833333333
+STU1295,John Young,Female,C,Science,7.0,96.3,57.0
+STU1110,Richard Rodriguez,Male,A,Science,10.1,79.8,86.5
+STU1134,Rebecca Jackson,Female,C,Science,4.4,67.5,66.0
+STU1252,Tanya Kim,Female,C,English,8.0,95.2,66.8
+STU1232,Christopher Parker,Female,A,Science,17.4,97.5,85.1
+STU1209,Brian Lee,Male,A,Computer Science,16.2,73.5,56.3
+STU1285,Elaine Brooks,Male,C,Science,11.3,94.5,61.3
+STU1240,Andrew Avila,Female,A,Computer Science,4.5,77.6,50.4
+STU1068,James Brown,Male,A,Mathematics,23.9,70.9,57.3
+STU1217,Mark Brown,Female,A,Mathematics,15.0,78.3,61.7
+STU1061,Gerald Hensley,Male,A,English,18.0,86.3,74.2
+STU1184,Lindsay Martinez,Male,A,English,14.5,86.8,69.9
+STU1236,Andrew Reynolds,Male,C,English,10.9,88.7,65.2
+STU1003,Daniel Wagner,Female,A,English,4.0,92.2,56.5
+STU1013,Michele Williams,Male,C,English,19.8,61.3,73.8
+STU1283,Shelia Wallace,Male,B,Mathematics,8.4,95.9,62.6
+STU1278,Shannon James,Female,A,Mathematics,14.4,100.0,74.6
+STU1144,Amber Wright,Male,C,Science,17.5,97.1,68.3
+STU1294,Ryan Gonzalez,Male,A,Computer Science,20.2,91.2,74.4
+STU1145,Joyce Solis,Male,A,Mathematics,15.9,88.4,71.1
+STU1103,Christine Wright,Male,C,Science,16.7,76.7,60.5
+STU1311,Victor Taylor,Male,A,English,11.8,100.0,80.9
+STU1225,Benjamin Smith,Male,B,Science,12.5,82.7,61.2
+STU1083,Paul Jones,Male,B,Mathematics,11.8,85.5,70.6
+STU1296,Laura Haney,Female,A,Computer Science,8.7,100.0,82.4
+STU1169,Daniel Murphy,Female,C,Science,0.8,85.0,55.6
+STU1058,Brent Jordan,Male,A,Science,11.5,69.7,54.9
+STU1257,Kathleen Moran,Female,B,English,12.7,79.3,84.9
+STU1050,Jessica Holmes,Female,C,Science,9.8,95.6,75.6
+STU1121,Kenneth Scott,Female,A,Mathematics,9.3,81.2,50.3
+STU1289,Briana Murray,Female,A,Mathematics,10.9,100.0,45.2
+STU1205,David Martinez,Male,A,Mathematics,13.4,94.9,64.5
+STU1076,Angela Lopez,Female,C,Mathematics,7.1,78.5,29.7
+STU1282,Jessica Garcia,Male,B,Science,8.5,79.2,50.8
+STU1193,Angelica Keith,Female,C,English,14.0,86.3,72.2
+STU1073,Lauren Daniels,Female,C,English,7.1,86.3,81.6
+STU1080,Kelly Donovan,Female,B,English,7.9,71.5,65.2
+STU1135,Jose Schultz,Male,B,History,16.0,72.4,70.4
+STU1291,Stephanie Byrd,Male,A,Science,7.3,87.0,59.1
+STU1205,David Martinez,Male,A,Science,13.4,94.9,37.9
+STU1223,Theresa Clark,Male,A,Computer Science,21.4,84.7,51.9
+STU1179,Robert Oconnell,Male,A,Computer Science,13.4,81.0,82.2
+STU1107,Sierra Johnson,Female,C,Mathematics,10.8,100.0,72.1
+STU1190,Debra Morton,Male,A,Science,6.5,66.9,55.3
+STU1195,Allen Rosales,Male,B,Computer Science,16.1,79.7,72.0
+STU1099,Stephen Mckee,Male,A,Science,8.7,72.9,59.4
+STU1319,Connie Brown,Male,C,Mathematics,12.5,72.5,69.3
+STU1091,Brian Rodriguez,Female,A,Computer Science,15.3,67.4,77.6
+STU1261,Desiree Tyler,Female,A,History,12.8,84.8,68.64270833333333
+STU1042,Sherry Decker,Male,C,Science,11.4,90.0,60.5
+STU1187,Samantha Garcia,Female,C,English,12.4,81.0,75.7
+STU1034,Debra Davidson,Female,B,History,11.9,81.5,74.1
+STU1262,Timothy Romero,Male,C,Science,24.8,90.2,74.2
+STU1038,Elizabeth Fowler,Female,B,English,12.0,100.0,64.7
+STU1028,Zachary Hicks,Female,B,English,13.0,91.1,75.7
+STU1243,Brandon Bailey MD,Male,C,Science,11.3,90.6,70.0
+STU1045,Philip Cannon,Female,C,Computer Science,14.4,94.3,76.4
+STU1113,Crystal Johnson,Female,C,Computer Science,9.3,78.8,53.8
+STU1151,Pamela Boyd,Male,C,History,12.4,88.1,75.1
+STU1248,Jose Travis,Female,B,Science,17.4,83.3,68.64270833333333
+STU1119,Jeffrey Chandler,Female,A,English,13.4,95.5,76.6
+STU1152,Denise Jones,Male,B,Science,14.4,94.3,70.4
+STU1030,Rebecca Henderson,Female,A,Computer Science,9.6,84.9,70.8
+STU1176,Michael Elliott,Female,B,Computer Science,16.5,100.0,74.2
+STU1241,Matthew Moon,Female,A,Mathematics,10.7,84.9,66.5
+STU1271,Veronica Simpson,Female,A,Computer Science,10.7,74.4,87.4
+STU1203,Joseph Coleman,Female,C,History,17.0,83.2,60.4
+STU1014,Dylan Miller,Male,B,Computer Science,12.8,81.5,49.7
+STU1161,Jennifer Adkins,Female,B,History,17.2,89.8,79.0
+STU1082,Michael Evans,Male,B,Computer Science,11.1,92.1,94.0
+STU1246,Krista Gibson,Male,A,Mathematics,16.0,82.2,51.6
+STU1186,Jonathan Peterson,Female,A,Mathematics,16.8,83.1,75.0
+STU1128,Cameron Fisher,Male,A,Mathematics,9.2,81.4,65.1
+STU1046,John Pierce,Male,B,History,15.7,67.4,57.7
+STU1004,Cristian Santos,Male,A,Mathematics,5.2,80.3,30.2
+STU1299,Amber Obrien,Male,A,Mathematics,20.8,92.5,64.3
+STU1005,Connie Lawrence,Male,A,Computer Science,14.7,90.3,78.1
+STU1160,Paul Castaneda,Male,C,History,14.7,78.5,64.4
+STU1176,Michael Elliott,Female,B,English,16.5,100.0,74.0
+STU1210,Christopher Smith,Female,C,Computer Science,7.5,83.9,34.6
+STU1058,Brent Jordan,Male,A,Mathematics,11.5,69.7,57.7
+STU1182,Angela Vaughn,Female,C,Computer Science,7.6,97.1,62.2
+STU1255,Kristen Davis,Female,A,Science,12.8,89.8,69.3
+STU1218,Justin Torres,Female,C,History,13.1,85.7,71.3
+STU1222,Elizabeth Oliver DDS,Male,B,Science,5.3,90.1,40.5
+STU1022,Ethan Adams,Male,C,Computer Science,9.8,84.82219387755103,86.7
+STU1223,Theresa Clark,Male,A,Mathematics,21.4,84.7,72.0
+STU1093,Christina Walters,Female,A,Mathematics,12.0,92.9,73.5
+STU1177,Michael Wang,Male,B,Computer Science,12.5,87.1,93.6
+STU1033,Nathan Maldonado,Female,B,English,13.7,94.9,67.7
+STU1081,Mike Allen,Female,B,English,7.5,84.82219387755103,55.9
+STU1064,Jessica Callahan,Male,A,Mathematics,8.3,96.3,76.4
+STU1311,Victor Taylor,Male,A,Mathematics,11.8,100.0,86.9
+STU1179,Robert Oconnell,Male,A,English,13.4,81.0,75.7
+STU1220,Courtney Mills,Female,A,Science,13.3,94.5,88.6
+STU1140,Cheyenne Horton,Female,A,Computer Science,11.3,91.9,73.4
+STU1184,Lindsay Martinez,Male,A,Mathematics,14.5,86.8,79.0
+STU1113,Crystal Johnson,Female,C,Science,9.3,78.8,56.2
+STU1119,Jeffrey Chandler,Female,A,History,13.4,95.5,84.1
+STU1051,Danny Morgan,Female,B,English,9.6,86.2,84.0
+STU1051,Danny Morgan,Female,B,Mathematics,9.6,86.2,54.2
+STU1145,Joyce Solis,Male,A,English,15.9,88.4,64.1
+STU1141,David Douglas Jr.,Male,C,Mathematics,10.0,74.4,69.3
+STU1197,Spencer Haynes,Female,C,English,9.8,64.6,66.2
+STU1099,Stephen Mckee,Male,A,English,8.7,72.9,80.9
+STU1179,Robert Oconnell,Male,A,History,13.4,81.0,72.5
+STU1026,Justin Baker,Male,B,Mathematics,16.4,86.0,41.2
+STU1317,Ashley Hall,Male,A,Computer Science,9.9,86.8,63.3
+STU1020,Margaret Hawkins DDS,Female,B,Mathematics,19.4,98.4,56.9
+STU1034,Debra Davidson,Female,B,Science,11.9,81.5,58.2
+STU1098,Jessica Smith,Male,B,Science,10.1,65.7,63.3
+STU1302,Megan Le,Female,C,Computer Science,18.6,80.0,40.7
+STU1022,Ethan Adams,Male,C,Mathematics,9.8,90.7,54.2
+STU1244,Shannon Rivera,Male,C,Computer Science,12.0,78.7,49.0
+STU1204,Erin Warner,Female,A,Mathematics,3.8,91.5,55.8
+STU1245,Donna Landry,Female,A,Science,5.4,95.0,78.5
+STU1142,Patricia Rodriguez,Male,A,English,9.0,50.2,54.2
+STU1165,John Anderson,Female,B,English,16.7,89.9,63.9
+STU1203,Joseph Coleman,Female,C,Computer Science,17.0,83.2,86.9
+STU1232,Christopher Parker,Female,A,Mathematics,17.4,97.5,78.7
+STU1192,Debra Christian,Female,C,Mathematics,19.5,80.2,82.8
+STU1131,Dustin Jordan,Male,C,Computer Science,0.0,95.8,63.4
+STU1280,Amanda Jones,Female,A,English,11.6,88.9,55.6
+STU1054,Shannon Jones,Female,B,Mathematics,4.8,97.9,63.0
+STU1012,Lisa Hensley,Female,C,History,12.6,88.8,61.2
+STU1078,Steve Sanchez,Male,B,History,19.6,93.7,67.0
+STU1218,Justin Torres,Female,C,Computer Science,13.1,85.7,64.3
+STU1178,Lawrence Adkins,Female,A,English,7.6,87.7,63.4
+STU1259,Mrs. Kristen Reyes,Male,B,Mathematics,15.4,81.0,76.2
+STU1108,Evelyn Galvan,Male,B,History,9.7,69.3,59.0
+STU1155,Michelle Brown,Male,A,History,12.6,92.2,73.7
+STU1236,Andrew Reynolds,Male,C,Computer Science,10.9,88.7,42.8
+STU1260,Katie Suarez,Female,A,Mathematics,11.4,100.0,50.9
+STU1033,Nathan Maldonado,Female,B,Computer Science,13.7,94.9,51.8
+STU1007,Gina Moore,Female,C,Science,19.7,100.0,75.8
+STU1048,Joshua Blair,Female,A,History,22.3,71.8,72.2
+STU1016,Holly Wood,Male,A,English,17.1,70.7,77.1
+STU1256,Susan Murray MD,Female,B,Computer Science,8.6,84.8,68.64270833333333
+STU1189,Jessica Gross,Male,A,Mathematics,14.0,86.7,57.3
+STU1172,Joshua Cooke,Female,B,Mathematics,4.1,85.2,54.3
+STU1074,Amy Silva,Female,B,English,12.1,89.1,80.5
+STU1209,Brian Lee,Male,A,Science,16.2,73.5,82.2
+STU1272,Jonathan Lawrence,Female,B,Science,11.3,94.9,66.7
+STU1266,Kimberly Gibson,Female,A,English,1.6,82.3,54.0
+STU1234,Michael Lyons,Male,A,Mathematics,16.3,74.7,46.2
+STU1150,David Wright,Female,B,Science,12.8,87.4,61.4
+STU1101,Cameron Parker,Female,C,English,5.5,91.8,58.8
+STU1207,Cathy Robinson,Female,B,English,9.4,98.1,94.8
+STU1246,Krista Gibson,Male,A,Computer Science,16.0,82.2,62.8
+STU1116,William Herrera,Female,A,Computer Science,14.0,81.3,82.9
+STU1102,Rebecca Valencia,Male,A,Science,2.4,83.3,59.4
+STU1035,Jeffrey Chavez,Female,A,English,16.0,87.4,77.7
+STU1055,Michael Lewis,Female,C,Science,11.0,95.6,73.0
+STU1175,Alex Hernandez,Male,C,Computer Science,16.1,71.5,80.6
+STU1109,Sharon Cochran,Male,A,English,8.9,84.82219387755103,96.9
+STU1143,Christopher Rubio,Male,A,Computer Science,15.8,76.3,100.0
+STU1095,Anna Henderson,Male,A,Science,17.1,84.82219387755103,93.4
+STU1045,Philip Cannon,Female,C,Mathematics,14.4,94.3,84.6
+STU1126,Michelle Evans,Female,A,English,16.7,76.6,69.7
+STU1043,Anthony Humphrey,Female,B,Science,11.6,90.3,87.9
+STU1210,Christopher Smith,Female,C,History,7.5,83.9,51.9
+STU1167,Alyssa Day,Male,A,English,18.5,89.0,65.1
+STU1036,Sherri Baker,Male,C,Mathematics,10.6,86.8,65.0
+STU1183,Ashley Barton,Female,A,History,10.0,70.6,86.9
+STU1149,Stephanie Manning,Male,B,Mathematics,6.8,89.6,25.5
+STU1180,Alexander Collins,Male,A,Science,12.8,90.4,60.0
+STU1296,Laura Haney,Female,A,History,8.7,100.0,46.5
+STU1307,Carlos Ryan,Male,A,Computer Science,1.2,93.7,47.0
+STU1135,Jose Schultz,Male,B,English,16.0,72.4,48.5
+STU1127,Jason Powell,Female,A,History,8.2,86.6,63.0
+STU1008,Gabrielle Davis,Female,C,Computer Science,7.9,75.0,56.1
+STU1299,Amber Obrien,Male,A,History,20.8,92.5,71.1
+STU1052,Crystal Robinson,Female,A,Computer Science,7.9,93.2,53.8
+STU1217,Mark Brown,Female,A,History,15.0,78.3,88.2
+STU1311,Victor Taylor,Male,A,Computer Science,11.8,100.0,67.8
+STU1247,Frank Cordova,Female,B,History,11.2,84.7,62.9
+STU1315,Jordan Chambers,Female,A,Mathematics,15.4,79.3,55.4
+STU1179,Robert Oconnell,Male,A,Science,13.4,81.0,68.2
+STU1170,Jamie Walton,Female,B,Mathematics,17.3,93.2,45.7
+STU1018,Lisa Jackson,Male,A,Computer Science,6.9,69.8,37.4
+STU1035,Jeffrey Chavez,Female,A,Mathematics,16.0,87.4,90.5
+STU1079,Lisa Barnes,Male,A,History,0.0,87.8,53.3
+STU1239,Yvonne Chambers,Male,C,Science,7.9,81.8,80.0
+STU1066,Tracy House,Male,C,English,9.3,80.3,68.3
+STU1211,Denise Mccann,Female,A,Science,0.4,91.3,39.7
+STU1148,Kathy Rivas,Male,A,Computer Science,3.1,68.6,45.5
+STU1251,Olivia Harris,Male,A,Computer Science,14.6,80.0,81.5
+STU1074,Amy Silva,Female,B,Computer Science,12.1,89.1,54.3
+STU1284,Stephanie Williams,Female,B,Science,12.5,86.1,68.6
+STU1081,Mike Allen,Female,B,History,7.5,90.9,68.64270833333333
+STU1137,Courtney Gonzalez,Female,A,Mathematics,13.3,75.5,67.2
+STU1083,Paul Jones,Male,B,History,11.8,85.5,63.2
+STU1282,Jessica Garcia,Male,B,History,8.5,79.2,44.4
+STU1028,Zachary Hicks,Female,B,Computer Science,13.0,91.1,89.6
+STU1053,Mark Perez,Female,C,Mathematics,9.2,91.2,67.3
+STU1197,Spencer Haynes,Female,C,Science,9.8,84.82219387755103,46.8
+STU1002,Angie Henderson,Female,A,Computer Science,10.4,100.0,73.6
+STU1223,Theresa Clark,Male,A,History,21.4,84.7,74.7
+STU1105,Marc Moore,Male,A,History,12.6,78.4,68.64270833333333
+STU1078,Steve Sanchez,Male,B,Science,19.6,93.7,81.0
+STU1170,Jamie Walton,Female,B,History,17.3,93.2,77.2
+STU1145,Joyce Solis,Male,A,Computer Science,15.9,88.4,97.4
+STU1160,Paul Castaneda,Male,C,Science,14.7,78.5,61.3
+STU1015,Brian Ramirez,Male,C,History,17.8,87.0,84.5
+STU1120,Larry Dixon,Female,B,History,8.4,88.4,74.4
+STU1077,Megan Young,Male,A,English,12.4,95.4,73.2
+STU1036,Sherri Baker,Male,C,History,10.6,86.8,61.3
+STU1294,Ryan Gonzalez,Male,A,History,20.2,91.2,82.2
+STU1280,Amanda Jones,Female,A,Computer Science,11.6,88.9,78.7
+STU1167,Alyssa Day,Male,A,Mathematics,18.5,89.0,61.5
+STU1303,Sara Fuller,Female,A,Mathematics,3.2,87.1,48.5
+STU1038,Elizabeth Fowler,Female,B,Mathematics,12.0,100.0,43.0
+STU1072,Brittney Phillips,Male,A,Computer Science,16.3,82.4,74.3
+STU1173,Matthew Harrington,Male,A,History,12.1,85.9,56.4
+STU1231,Susan Serrano,Male,B,Computer Science,11.3,88.2,49.8
+STU1049,Eric Carney,Male,A,Mathematics,10.4,82.7,59.3
+STU1176,Michael Elliott,Female,B,Science,16.5,100.0,89.8
+STU1054,Shannon Jones,Female,B,Computer Science,4.8,97.9,18.0
+STU1225,Benjamin Smith,Male,B,Computer Science,12.5,82.7,47.5
+STU1058,Brent Jordan,Male,A,Computer Science,11.5,69.7,69.1
+STU1064,Jessica Callahan,Male,A,Computer Science,8.3,96.3,51.6
+STU1154,Brenda Hall,Female,B,Mathematics,11.4,89.1,43.0
+STU1159,Jamie Smith,Female,C,Computer Science,10.4,100.0,56.8
+STU1107,Sierra Johnson,Female,C,Computer Science,10.8,100.0,73.6
+STU1135,Jose Schultz,Male,B,Science,16.0,72.4,48.4
+STU1226,Kirk Carter,Female,A,Computer Science,11.5,92.1,60.9
+STU1180,Alexander Collins,Male,A,Mathematics,12.8,90.4,44.1
+STU1153,Devon Flores,Male,C,History,19.9,89.2,70.6
+STU1001,Noah Rhodes,Female,B,Mathematics,13.6,90.5,61.4
+STU1194,John Bishop,Male,A,Computer Science,10.3,88.7,65.2
+STU1233,Laura Roberts,Male,C,History,9.1,89.9,61.4
+STU1020,Margaret Hawkins DDS,Female,B,History,19.4,98.4,69.3
+STU1042,Sherry Decker,Male,C,Mathematics,11.4,90.0,63.8
+STU1294,Ryan Gonzalez,Male,A,Mathematics,20.2,91.2,75.7
+STU1008,Gabrielle Davis,Female,C,Science,7.9,75.0,53.1
+STU1277,Marie Christian,Female,C,Science,11.7,77.0,86.2
+STU1075,Sarah Moore,Female,C,English,16.8,65.7,68.0
+STU1255,Kristen Davis,Female,A,History,12.8,89.8,80.1
+STU1029,Anthony Rodriguez,Male,B,Science,1.1,69.8,46.4
+STU1222,Elizabeth Oliver DDS,Male,B,Mathematics,5.3,90.1,50.9
+STU1313,Tracy Ballard,Female,B,Science,18.7,100.0,100.0
+STU1291,Stephanie Byrd,Male,A,Mathematics,7.3,87.0,68.64270833333333
+STU1217,Mark Brown,Female,A,Computer Science,15.0,78.3,66.0
+STU1041,Fred Smith,Male,B,Mathematics,4.8,81.0,34.4
+STU1213,Katherine Salas,Male,A,History,25.2,84.82219387755103,91.9
+STU1005,Connie Lawrence,Male,A,English,14.7,90.3,61.0
+STU1220,Courtney Mills,Female,A,Computer Science,13.3,94.5,50.3
+STU1292,Jeremy Reed,Female,B,Science,13.2,74.7,73.0
+STU1227,Michael Warner,Male,A,English,15.9,92.2,77.7
+STU1040,Paula Moreno,Male,A,Computer Science,17.6,84.82219387755103,50.7
+STU1308,Kiara Mcintyre,Female,C,History,3.2,66.4,71.6
+STU1134,Rebecca Jackson,Female,C,Mathematics,4.4,67.5,30.8
+STU1124,Helen Jones,Male,C,Computer Science,22.2,100.0,100.0
+STU1082,Michael Evans,Male,B,Science,11.1,92.1,81.8
+STU1148,Kathy Rivas,Male,A,Mathematics,3.1,68.6,78.4
+STU1206,Bryan Herrera,Male,B,English,6.7,96.2,84.0
+STU1284,Stephanie Williams,Female,B,Computer Science,12.5,86.1,93.1
+STU1228,Michael Bradshaw,Female,A,English,24.7,89.6,81.0
+STU1199,Nathan Freeman,Female,B,History,9.2,95.8,61.9
+STU1041,Fred Smith,Male,B,Science,4.8,81.0,68.1
+STU1173,Matthew Harrington,Male,A,English,12.1,85.9,63.6
